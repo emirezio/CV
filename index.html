@@ -3,93 +3,77 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Emir Ghasemi — Robotics, Computer Vision, Embedded &amp; Network Systems Engineer</title>
-  <meta name="description" content="Interactive engineering CV of Emir Ghasemi — 2× robotics champion building across computer vision (VLMs/PyTorch/ONNX), robotics (RTOS/ROS), PCB hardware (KiCad), and enterprise network infrastructure." />
+  <title>Emir Ghasemi — Curriculum Vitae</title>
+  <meta name="description" content="Classical engineering monograph and curriculum vitae of Emir Ghasemi — Robotics, Computer Vision, Embedded Hardware (KiCad) &amp; Network Systems." />
   <meta name="author" content="Emir Ghasemi" />
-  <meta name="theme-color" content="#0A0D12" />
+  <meta name="theme-color" content="#0A141F" />
 
-  <!-- Open Graph / Social Preview -->
+  <!-- Open Graph -->
   <meta property="og:type" content="profile" />
   <meta property="og:url" content="https://emirezio.github.io/CV/" />
-  <meta property="og:title" content="Emir Ghasemi — Robotics, AI Vision &amp; Network Systems" />
-  <meta property="og:description" content="2× robotics champion building from copper traces and real-time firmware up to industrial computer vision, custom LAN protocols, and zero-downtime infrastructure." />
+  <meta property="og:title" content="Emir Ghasemi — Robotics, Computer Vision &amp; Systems" />
+  <meta property="og:description" content="Two-time robotics champion following a signal twice — once through the code, and once along a copper trace." />
   <meta property="og:image" content="https://emirezio.github.io/CV/og-preview.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Emir Ghasemi — Engineering CV" />
-  <meta name="twitter:description" content="Robotics, Computer Vision, Embedded &amp; Network Systems Engineer · 2× Robotics Champion" />
+  <meta name="twitter:title" content="Emir Ghasemi — Curriculum Vitae" />
+  <meta name="twitter:description" content="Robotics, Computer Vision, Embedded &amp; Network Systems · 2× Robotics Champion" />
   <meta name="twitter:image" content="https://emirezio.github.io/CV/og-preview.png" />
 
-  <!-- Inline SVG Favicon -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230D1117' stroke='%23E8924F' stroke-width='2.5'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Arial,sans-serif' font-weight='800' font-size='26' fill='%23F3F4F6'%3EE%3Ctspan fill='%23E8924F'%3EG%3C/tspan%3E%3C/text%3E%3C/svg%3E" />
+  <!-- Classic Serif Monogram Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%230A141F' stroke='%23C68452' stroke-width='2'/%3E%3Crect x='5' y='5' width='54' height='54' rx='5' fill='none' stroke='%23C68452' stroke-width='0.75' stroke-opacity='0.45'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Georgia,serif' font-style='italic' font-size='26' fill='%23F2E5CF'%3EEG%3C/text%3E%3C/svg%3E" />
 
-  <!-- Typography -->
+  <!-- Classical Typography: Cormorant Garamond + Inter + JetBrains Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
 
   <style>
     :root {
-      /* Anodized Obsidian & Signal Copper / Optical Cyan (Default Dark) */
-      --bg-base: #0A0D12;
-      --bg-grid: rgba(30, 38, 51, 0.55);
-      --bg-surface: #11161F;
-      --bg-surface-hover: #151C27;
-      --bg-elevated: #141A24;
-      --bg-inset: #0C1017;
-      --text-primary: #F3F4F6;
-      --text-secondary: #C5CBD6;
-      --text-muted: #8B949E;
-      --border-subtle: rgba(255, 255, 255, 0.08);
-      --border-strong: rgba(255, 255, 255, 0.16);
-
-      --copper: #E8924F;
-      --copper-dim: rgba(232, 146, 79, 0.14);
-      --copper-border: rgba(232, 146, 79, 0.34);
-      --cyan: #38BDF8;
-      --cyan-dim: rgba(56, 189, 248, 0.12);
-      --cyan-border: rgba(56, 189, 248, 0.34);
-
-      --nav-bg: rgba(10, 13, 18, 0.84);
-      --shadow-card: 0 10px 30px rgba(0, 0, 0, 0.36);
-      --shadow-frame: 0 22px 54px rgba(0, 0, 0, 0.52);
-      --chip-bg: #161D28;
-      --chip-text: #CBD5E1;
-      --cta-bg: #E8924F;
-      --cta-text: #0A0D12;
-      --toast-bg: #18212F;
+      /* Venetian Nocturne (Default Dark) */
+      --bg-base: #0A141F;
+      --bg-surface: #0F1C2A;
+      --bg-elevated: #142334;
+      --bg-inset: #08101A;
+      --text-primary: #F2E5CF;
+      --text-secondary: #CEC5B4;
+      --text-muted: #8B9AA8;
+      --copper: #C68452;
+      --copper-bright: #D89A68;
+      --copper-soft: rgba(198, 132, 82, 0.12);
+      --copper-rule: rgba(198, 132, 82, 0.36);
+      --rule: rgba(242, 229, 207, 0.11);
+      --rule-strong: rgba(242, 229, 207, 0.22);
+      --nav-bg: rgba(10, 20, 31, 0.90);
+      --chip-bg: rgba(242, 229, 207, 0.04);
+      --chip-text: #D7CEBE;
+      --cta-bg: #C68452;
+      --cta-text: #0A141F;
+      --shadow-folio: 0 18px 46px rgba(2, 6, 12, 0.44);
     }
 
     html[data-theme="light"] {
-      /* Archival Drafting Paper Light Mode */
-      --bg-base: #F6F5F1;
-      --bg-grid: rgba(209, 204, 193, 0.45);
-      --bg-surface: #FFFFFF;
-      --bg-surface-hover: #FCFBFA;
-      --bg-elevated: #FAF9F6;
-      --bg-inset: #EFEDE6;
-      --text-primary: #111318;
-      --text-secondary: #374151;
-      --text-muted: #5B6472;
-      --border-subtle: rgba(17, 19, 24, 0.09);
-      --border-strong: rgba(17, 19, 24, 0.18);
-
-      --copper: #B45309;
-      --copper-dim: rgba(180, 83, 9, 0.09);
-      --copper-border: rgba(180, 83, 9, 0.28);
-      --cyan: #0284C7;
-      --cyan-dim: rgba(2, 132, 199, 0.09);
-      --cyan-border: rgba(2, 132, 199, 0.28);
-
-      --nav-bg: rgba(246, 245, 241, 0.88);
-      --shadow-card: 0 6px 24px rgba(17, 19, 24, 0.05);
-      --shadow-frame: 0 18px 42px rgba(17, 19, 24, 0.10);
-      --chip-bg: #F3F1EC;
-      --chip-text: #334155;
-      --cta-bg: #111318;
-      --cta-text: #F6F5F1;
-      --toast-bg: #111318;
+      /* Archival Parchment (Light) */
+      --bg-base: #F7F1E5;
+      --bg-surface: #FCF9F2;
+      --bg-elevated: #FFFFFF;
+      --bg-inset: #EFE8D9;
+      --text-primary: #152B41;
+      --text-secondary: #344252;
+      --text-muted: #64707C;
+      --copper: #A46133;
+      --copper-bright: #8D5128;
+      --copper-soft: rgba(164, 97, 51, 0.08);
+      --copper-rule: rgba(164, 97, 51, 0.34);
+      --rule: rgba(21, 43, 65, 0.12);
+      --rule-strong: rgba(21, 43, 65, 0.24);
+      --nav-bg: rgba(247, 241, 229, 0.92);
+      --chip-bg: rgba(21, 43, 65, 0.03);
+      --chip-text: #2E3D4F;
+      --cta-bg: #152B41;
+      --cta-text: #F7F1E5;
+      --shadow-folio: 0 14px 36px rgba(21, 43, 65, 0.07);
     }
 
     *, *::before, *::after {
@@ -108,64 +92,56 @@
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
       background-color: var(--bg-base);
       background-image:
-        linear-gradient(to right, var(--bg-grid) 1px, transparent 1px),
-        linear-gradient(to bottom, var(--bg-grid) 1px, transparent 1px);
-      background-size: 48px 48px;
-      background-attachment: fixed;
+        radial-gradient(ellipse 72% 48% at 82% 4%, var(--copper-soft), transparent 68%),
+        radial-gradient(ellipse 58% 42% at 14% 92%, rgba(21, 43, 65, 0.28), transparent 72%);
       color: var(--text-primary);
-      line-height: 1.62;
+      line-height: 1.68;
       min-height: 100vh;
       overflow-x: hidden;
-      transition: background-color 0.28s ease, color 0.28s ease;
+      transition: background-color 0.3s ease, color 0.3s ease;
     }
 
-    /* Ambient copper/cyan horizon wash */
-    body::before {
-      content: '';
-      position: fixed;
-      inset: 0;
-      pointer-events: none;
-      background:
-        radial-gradient(640px 420px at 86% 6%, var(--copper-dim), transparent 65%),
-        radial-gradient(560px 380px at 8% 36%, var(--cyan-dim), transparent 65%);
-      z-index: 0;
+    html[data-theme="light"] body {
+      background-image:
+        radial-gradient(ellipse 70% 45% at 84% 4%, rgba(164, 97, 51, 0.06), transparent 68%),
+        radial-gradient(ellipse 60% 40% at 12% 94%, rgba(21, 43, 65, 0.03), transparent 70%);
     }
 
-    .scroll-progress {
+    .scroll-rule {
       position: fixed;
       top: 0;
       left: 0;
       height: 2px;
       width: 0%;
-      background: linear-gradient(90deg, var(--copper), var(--cyan));
+      background: linear-gradient(90deg, var(--copper), var(--copper-bright));
       z-index: 120;
       transition: width 0.08s linear;
     }
 
-    /* Sticky Precision Topbar */
+    /* Refined Editorial Topbar */
     .topbar {
       position: sticky;
       top: 0;
       z-index: 60;
       background: var(--nav-bg);
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
-      border-bottom: 1px solid var(--border-subtle);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--rule);
     }
 
     .topbar-inner {
-      max-width: 1140px;
+      max-width: 1080px;
       margin: 0 auto;
-      padding: 12px 24px;
+      padding: 13px 26px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 14px;
+      gap: 16px;
       flex-wrap: wrap;
     }
 
     .brand {
-      display: flex;
+      display: inline-flex;
       align-items: center;
       gap: 11px;
       text-decoration: none;
@@ -173,48 +149,40 @@
       flex-shrink: 0;
     }
 
-    .brand-monogram {
-      width: 34px;
-      height: 34px;
-      border-radius: 9px;
-      background: var(--bg-surface);
-      border: 1px solid var(--copper-border);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-family: 'Space Grotesk', sans-serif;
-      font-weight: 700;
-      font-size: 13.5px;
-      letter-spacing: -0.04em;
-      color: var(--text-primary);
-    }
-
-    .brand-monogram span {
+    .brand-mark {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-style: italic;
+      font-weight: 600;
+      font-size: 18px;
+      letter-spacing: 0.04em;
       color: var(--copper);
+      border: 1px solid var(--copper-rule);
+      padding: 2px 9px;
+      line-height: 1.3;
     }
 
     .brand-name {
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: 14.5px;
-      font-weight: 700;
-      letter-spacing: 0.03em;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 19px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
       text-transform: uppercase;
     }
 
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 20px;
+      gap: 22px;
     }
 
     .nav-links a {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-style: italic;
+      font-size: 16.5px;
+      font-weight: 500;
       color: var(--text-muted);
       text-decoration: none;
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 11.5px;
-      font-weight: 500;
-      letter-spacing: 0.03em;
-      transition: color 0.18s ease;
+      transition: color 0.2s ease;
     }
 
     .nav-links a:hover {
@@ -230,92 +198,85 @@
 
     .lang-switch {
       display: inline-flex;
-      background: var(--bg-inset);
-      border: 1px solid var(--border-subtle);
-      border-radius: 8px;
-      padding: 2px;
+      border: 1px solid var(--rule-strong);
+      border-radius: 3px;
+      overflow: hidden;
     }
 
     .lang-switch button {
       border: none;
       background: transparent;
       color: var(--text-muted);
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 11px;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 13.5px;
       font-weight: 600;
-      padding: 5px 9px;
-      border-radius: 6px;
+      letter-spacing: 0.1em;
+      padding: 5px 10px;
       cursor: pointer;
-      transition: all 0.18s ease;
+      transition: all 0.2s ease;
     }
 
     .lang-switch button.active {
-      background: var(--copper);
-      color: #0A0D12;
-    }
-
-    html[data-theme="light"] .lang-switch button.active {
-      color: #FFFFFF;
+      background: var(--copper-soft);
+      color: var(--copper);
     }
 
     .ctrl-btn {
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      border: 1px solid var(--border-subtle);
-      background: var(--bg-surface);
+      border: 1px solid var(--rule-strong);
+      background: transparent;
       color: var(--text-primary);
       text-decoration: none;
       font-family: 'Inter', sans-serif;
-      font-size: 12px;
+      font-size: 11.8px;
       font-weight: 500;
-      padding: 7px 11px;
-      border-radius: 8px;
+      letter-spacing: 0.02em;
+      padding: 6px 12px;
+      border-radius: 3px;
       cursor: pointer;
-      transition: border-color 0.18s ease, transform 0.15s ease, background-color 0.18s ease;
+      transition: border-color 0.2s ease, color 0.2s ease, background-color 0.2s ease;
       white-space: nowrap;
     }
 
     .ctrl-btn:hover {
-      border-color: var(--copper-border);
-      transform: translateY(-1px);
+      border-color: var(--copper);
+      color: var(--copper);
     }
 
     .ctrl-btn svg {
-      width: 14px;
-      height: 14px;
+      width: 13px;
+      height: 13px;
       flex-shrink: 0;
     }
 
     .ctrl-btn-primary {
       background: var(--cta-bg);
       color: var(--cta-text);
-      border-color: transparent;
+      border-color: var(--cta-bg);
       font-weight: 600;
     }
 
     .ctrl-btn-primary:hover {
-      opacity: 0.92;
-      border-color: transparent;
+      color: var(--cta-text);
+      opacity: 0.9;
     }
 
-    /* Main Container */
+    /* Main Monograph Container */
     .container {
-      position: relative;
-      z-index: 1;
-      max-width: 1140px;
+      max-width: 1080px;
       margin: 0 auto;
-      padding: 46px 24px 80px;
+      padding: 54px 26px 90px;
       display: flex;
       flex-direction: column;
-      gap: 60px;
+      gap: 64px;
     }
 
-    /* Reveal Animations */
     .reveal {
       opacity: 0;
-      transform: translateY(18px);
-      transition: opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1), transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+      transform: translateY(16px);
+      transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
     }
 
     .reveal.in-view {
@@ -323,411 +284,403 @@
       transform: translateY(0);
     }
 
-    /* Hero Section */
+    /* Editorial Monograph Hero */
     .hero {
       display: grid;
-      grid-template-columns: 1.24fr 0.76fr;
-      gap: 44px;
+      grid-template-columns: 1.28fr 0.72fr;
+      gap: 50px;
       align-items: center;
     }
 
     .hero-left {
       display: flex;
       flex-direction: column;
-      gap: 18px;
+      gap: 16px;
     }
 
-    .telemetry-line {
+    .eyebrow {
       display: inline-flex;
       align-items: center;
-      gap: 10px;
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 11.5px;
-      font-weight: 500;
-      letter-spacing: 0.08em;
-      color: var(--text-muted);
+      gap: 14px;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 13.5px;
+      font-weight: 600;
+      letter-spacing: 0.22em;
       text-transform: uppercase;
-      flex-wrap: wrap;
+      color: var(--copper);
     }
 
-    .status-dot {
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: var(--copper);
-      box-shadow: 0 0 10px var(--copper);
-      animation: pulse 2.4s ease-in-out infinite;
-    }
-
-    @keyframes pulse {
-      0%, 100% { opacity: 1; }
-      50% { opacity: 0.35; }
+    .eyebrow::before,
+    .eyebrow::after {
+      content: '';
+      width: 28px;
+      height: 1px;
+      background: var(--copper-rule);
     }
 
     .hero-name {
       margin: 0;
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: clamp(46px, 6.8vw, 76px);
-      font-weight: 700;
-      line-height: 0.96;
-      letter-spacing: -0.04em;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(54px, 7.6vw, 86px);
+      font-weight: 500;
+      line-height: 0.94;
+      letter-spacing: -0.015em;
       color: var(--text-primary);
     }
 
-    .hero-name .surname {
+    .hero-name span {
       display: block;
-      color: var(--copper);
+      font-weight: 400;
     }
 
     .hero-role {
-      margin: 0;
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 13.5px;
-      font-weight: 600;
-      letter-spacing: 0.04em;
-      color: var(--cyan);
-      text-transform: uppercase;
+      margin: 2px 0 0;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-style: italic;
+      font-size: clamp(20px, 2.5vw, 25px);
+      font-weight: 400;
+      color: var(--copper-bright);
+      letter-spacing: 0.01em;
     }
 
-    .hero-statement {
-      margin: 4px 0 0;
-      font-size: 15.2px;
+    .hero-epigraph {
+      margin: 10px 0 0;
+      padding-left: 18px;
+      border-left: 1.5px solid var(--copper);
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-style: italic;
+      font-size: 19px;
+      line-height: 1.52;
+      color: var(--text-primary);
+      max-width: 560px;
+    }
+
+    .hero-summary {
+      margin: 0;
+      font-size: 14.4px;
       line-height: 1.72;
       color: var(--text-secondary);
-      max-width: 590px;
-      padding-left: 16px;
-      border-left: 2px solid var(--copper);
+      max-width: 560px;
     }
 
-    .hero-statement strong {
-      color: var(--text-primary);
-      font-weight: 600;
-    }
-
-    /* Contact Grid */
     .contact-grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 10px;
-      margin-top: 6px;
+      gap: 0;
+      margin-top: 8px;
+      border-top: 1px solid var(--rule);
+      border-bottom: 1px solid var(--rule);
     }
 
-    .contact-tile {
+    .contact-item {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 10px;
-      padding: 11px 13px;
-      border-radius: 10px;
-      background: var(--bg-surface);
-      border: 1px solid var(--border-subtle);
+      gap: 8px;
+      padding: 11px 12px 11px 2px;
       color: var(--text-secondary);
       text-decoration: none;
-      font-size: 12.6px;
-      font-weight: 500;
-      transition: border-color 0.18s ease, color 0.18s ease, transform 0.18s ease;
+      font-size: 12.8px;
       min-width: 0;
+      transition: color 0.2s ease;
     }
 
-    .contact-tile:hover {
-      border-color: var(--copper-border);
-      color: var(--text-primary);
-      transform: translateY(-1px);
+    .contact-item:nth-child(odd) {
+      border-right: 1px solid var(--rule);
+      padding-right: 14px;
     }
 
-    .contact-tile-left {
+    .contact-item:nth-child(even) {
+      padding-left: 14px;
+    }
+
+    .contact-item:nth-child(1),
+    .contact-item:nth-child(2) {
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .contact-item:hover {
+      color: var(--copper);
+    }
+
+    .contact-left {
       display: flex;
       align-items: center;
       gap: 9px;
       min-width: 0;
       flex: 1;
+      text-decoration: none;
+      color: inherit;
     }
 
-    .contact-tile svg {
-      width: 15px;
-      height: 15px;
+    .contact-item svg {
+      width: 14px;
+      height: 14px;
       color: var(--copper);
       flex-shrink: 0;
     }
 
-    .contact-tile.cyan-icon svg {
-      color: var(--cyan);
-    }
-
-    .contact-tile-text {
+    .contact-text {
       overflow: hidden;
       text-overflow: ellipsis;
       white-space: nowrap;
     }
 
-    .copy-icon-btn {
-      border: 1px solid var(--border-subtle);
-      background: var(--bg-inset);
+    .copy-btn {
+      border: none;
+      background: transparent;
       color: var(--text-muted);
-      border-radius: 6px;
-      padding: 4px 7px;
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 10px;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-style: italic;
+      font-size: 13.5px;
       cursor: pointer;
+      padding: 2px 6px;
       flex-shrink: 0;
-      transition: color 0.16s ease, border-color 0.16s ease;
+      transition: color 0.18s ease;
     }
 
-    .copy-icon-btn:hover {
-      color: var(--text-primary);
-      border-color: var(--copper-border);
+    .copy-btn:hover {
+      color: var(--copper);
     }
 
-    /* Portrait Card with Optical Brackets */
-    .portrait-wrap {
+    /* Gallery-Matted Portrait Frame with Copper Double Border & Corner Diamonds */
+    .portrait-mat {
       position: relative;
-      padding: 16px;
-    }
-
-    .bracket {
-      position: absolute;
-      width: 24px;
-      height: 24px;
-      border-color: var(--cyan);
-      border-style: solid;
-      pointer-events: none;
-      opacity: 0.78;
-    }
-
-    .bracket.tl { top: 0; left: 0; border-width: 2px 0 0 2px; border-radius: 3px 0 0 0; }
-    .bracket.tr { top: 0; right: 0; border-width: 2px 2px 0 0; border-radius: 0 3px 0 0; }
-    .bracket.bl { bottom: 0; left: 0; border-width: 0 0 2px 2px; border-radius: 0 0 0 3px; }
-    .bracket.br { bottom: 0; right: 0; border-width: 0 2px 2px 0; border-radius: 0 0 3px 0; }
-
-    .portrait-card {
+      padding: 14px;
       background: var(--bg-surface);
-      border: 1px solid var(--border-strong);
-      border-radius: 16px;
-      padding: 10px;
-      box-shadow: var(--shadow-frame);
+      border: 1px solid var(--copper-rule);
+      box-shadow: var(--shadow-folio);
     }
 
-    .portrait-viewport {
+    .portrait-mat::before {
+      content: '';
+      position: absolute;
+      inset: 6px;
+      border: 1px solid var(--rule);
+      pointer-events: none;
+    }
+
+    .diamond {
+      position: absolute;
+      width: 7px;
+      height: 7px;
+      background: var(--copper);
+      transform: rotate(45deg);
+      pointer-events: none;
+    }
+
+    .diamond.tl { top: -3.5px; left: -3.5px; }
+    .diamond.tr { top: -3.5px; right: -3.5px; }
+    .diamond.bl { bottom: -3.5px; left: -3.5px; }
+    .diamond.br { bottom: -3.5px; right: -3.5px; }
+
+    .portrait-frame {
       position: relative;
       aspect-ratio: 1 / 1;
       width: 100%;
-      border-radius: 10px;
       overflow: hidden;
       background: var(--bg-inset);
-      border: 1px solid var(--copper-border);
     }
 
-    .portrait-viewport img {
+    .portrait-frame img {
       position: absolute;
       inset: 0;
       width: 100%;
       height: 100%;
       object-fit: cover;
-      object-position: center 22%;
-      transition: opacity 0.3s ease, transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+      object-position: center 20%;
+      transition: opacity 0.35s ease, transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
     }
 
-    .portrait-viewport img.photo-hidden {
+    .portrait-frame img.photo-hidden {
       opacity: 0;
       pointer-events: none;
     }
 
-    .portrait-card:hover .portrait-viewport img:not(.photo-hidden) {
+    .portrait-mat:hover .portrait-frame img:not(.photo-hidden) {
       transform: scale(1.025);
     }
 
-    .portrait-bar {
+    .portrait-caption {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 8px;
-      padding: 10px 4px 2px;
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 10.5px;
+      gap: 10px;
+      padding: 11px 2px 0;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-style: italic;
+      font-size: 14.5px;
       color: var(--text-muted);
     }
 
     .photo-toggle {
       display: inline-flex;
-      background: var(--bg-inset);
-      border: 1px solid var(--border-subtle);
-      border-radius: 6px;
-      padding: 2px;
+      gap: 10px;
+      align-items: center;
     }
 
     .photo-toggle button {
       border: none;
       background: transparent;
       color: var(--text-muted);
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 10px;
-      font-weight: 600;
-      padding: 3px 8px;
-      border-radius: 4px;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 13px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
       cursor: pointer;
-      transition: all 0.16s ease;
+      padding: 0 0 2px;
+      border-bottom: 1px solid transparent;
+      transition: color 0.18s ease, border-color 0.18s ease;
     }
 
     .photo-toggle button.active {
-      background: var(--copper-dim);
       color: var(--copper);
+      border-bottom-color: var(--copper);
     }
 
-    /* Impact Telemetry Strip */
-    .telemetry-strip {
+    /* Classic 4-Column Hairline Metrics Bar */
+    .metrics-bar {
       display: grid;
       grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 14px;
+      border-top: 1px solid var(--copper-rule);
+      border-bottom: 1px solid var(--copper-rule);
+      padding: 22px 0;
     }
 
-    .metric-box {
-      background: var(--bg-surface);
-      border: 1px solid var(--border-subtle);
-      border-radius: 12px;
-      padding: 18px 20px;
-      box-shadow: var(--shadow-card);
+    .metric-cell {
+      padding: 4px 20px;
+      border-right: 1px solid var(--rule);
       display: flex;
       flex-direction: column;
-      gap: 4px;
-      position: relative;
-      overflow: hidden;
+      gap: 2px;
     }
 
-    .metric-box::before {
-      content: '';
-      position: absolute;
-      left: 0;
-      top: 0;
-      right: 0;
-      height: 2px;
-      background: var(--copper);
-      opacity: 0.7;
-    }
-
-    .metric-box.cyan::before {
-      background: var(--cyan);
-    }
+    .metric-cell:first-child { padding-left: 0; }
+    .metric-cell:last-child { border-right: none; padding-right: 0; }
 
     .metric-value {
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: 22px;
-      font-weight: 700;
-      letter-spacing: -0.02em;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 27px;
+      font-weight: 600;
+      line-height: 1.1;
       color: var(--text-primary);
     }
 
     .metric-label {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 10.5px;
-      letter-spacing: 0.05em;
-      text-transform: uppercase;
-      color: var(--text-muted);
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-style: italic;
+      font-size: 15px;
+      color: var(--copper);
     }
 
     .metric-sub {
-      font-size: 12.2px;
-      color: var(--text-secondary);
+      font-size: 11.8px;
+      color: var(--text-muted);
       margin-top: 2px;
     }
 
-    /* Section Header */
-    .sec-header {
+    /* Classical Movement Section Headers (Echoing L'Inverno I.svg) */
+    .movement-head {
       display: flex;
-      align-items: baseline;
-      justify-content: space-between;
+      align-items: center;
       gap: 14px;
-      flex-wrap: wrap;
-      margin-bottom: 22px;
-      padding-bottom: 12px;
-      border-bottom: 1px solid var(--border-subtle);
+      margin-bottom: 24px;
+      width: 100%;
     }
 
-    .sec-title-group {
-      display: flex;
-      align-items: baseline;
-      gap: 12px;
-    }
-
-    .sec-index {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 12px;
-      font-weight: 700;
-      color: var(--copper);
-      letter-spacing: 0.08em;
-    }
-
-    .sec-title {
-      margin: 0;
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: clamp(22px, 3vw, 28px);
-      font-weight: 700;
-      letter-spacing: -0.025em;
-      color: var(--text-primary);
-    }
-
-    .sec-sub {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 11.5px;
-      color: var(--text-muted);
+    .mv-numeral {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 24px;
+      font-weight: 500;
       letter-spacing: 0.04em;
+      color: var(--copper);
+      flex-shrink: 0;
+      line-height: 1;
     }
 
-    /* Filter Bar */
+    .mv-diamond {
+      width: 6px;
+      height: 6px;
+      background: var(--copper);
+      transform: rotate(45deg);
+      flex-shrink: 0;
+    }
+
+    .mv-title {
+      margin: 0;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-style: italic;
+      font-weight: 500;
+      font-size: clamp(26px, 3.2vw, 33px);
+      line-height: 1.05;
+      color: var(--text-primary);
+      flex-shrink: 0;
+    }
+
+    .mv-trace {
+      flex: 1;
+      height: 30px;
+      min-width: 60px;
+      display: block;
+    }
+
+    .mv-trace path,
+    .mv-trace circle {
+      stroke: var(--copper);
+      stroke-width: 1.05;
+      fill: none;
+      opacity: 0.72;
+    }
+
+    /* Subtle Filter Row */
     .filter-bar {
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 12px;
       flex-wrap: wrap;
-      margin-bottom: 20px;
+      margin-bottom: 22px;
     }
 
     .filter-pills {
       display: flex;
       flex-wrap: wrap;
-      gap: 8px;
+      gap: 18px;
     }
 
     .filter-pill {
-      border: 1px solid var(--border-subtle);
-      background: var(--bg-surface);
-      color: var(--text-secondary);
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 11.5px;
+      border: none;
+      border-bottom: 1.5px solid transparent;
+      background: transparent;
+      color: var(--text-muted);
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 16.5px;
       font-weight: 500;
-      padding: 6px 13px;
-      border-radius: 7px;
+      letter-spacing: 0.04em;
+      padding: 4px 2px;
       cursor: pointer;
-      transition: all 0.16s ease;
+      transition: color 0.18s ease, border-color 0.18s ease;
     }
 
     .filter-pill:hover {
-      border-color: var(--copper-border);
       color: var(--text-primary);
     }
 
     .filter-pill.active {
-      background: var(--copper);
-      color: #0A0D12;
-      border-color: var(--copper);
-      font-weight: 600;
-    }
-
-    html[data-theme="light"] .filter-pill.active {
-      color: #FFFFFF;
+      color: var(--copper);
+      border-bottom-color: var(--copper);
     }
 
     .active-tag-banner {
       display: none;
       align-items: center;
       gap: 10px;
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 11.5px;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-style: italic;
+      font-size: 15px;
       color: var(--text-secondary);
-      background: var(--bg-inset);
-      border: 1px solid var(--cyan-border);
-      padding: 5px 11px;
-      border-radius: 7px;
+      border-bottom: 1px solid var(--copper-rule);
+      padding-bottom: 2px;
     }
 
     .active-tag-banner.visible {
@@ -737,507 +690,394 @@
     .active-tag-banner button {
       border: none;
       background: transparent;
-      color: var(--cyan);
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 11px;
-      font-weight: 600;
+      color: var(--copper);
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-style: italic;
+      font-size: 14.5px;
       cursor: pointer;
-      padding: 0;
       text-decoration: underline;
+      padding: 0;
     }
 
-    /* Projects Grid */
-    .projects-grid {
+    /* Works Folio Grid */
+    .works-grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 18px;
+      gap: 20px;
     }
 
-    .proj-card {
-      position: relative;
+    .folio-card {
       background: var(--bg-surface);
-      border: 1px solid var(--border-subtle);
-      border-radius: 14px;
-      padding: 24px 26px;
-      box-shadow: var(--shadow-card);
+      border: 1px solid var(--rule);
+      padding: 26px 28px;
       display: flex;
       flex-direction: column;
-      gap: 13px;
-      overflow: hidden;
-      transition: transform 0.22s ease, border-color 0.2s ease, opacity 0.2s ease;
+      gap: 12px;
+      position: relative;
+      transition: border-color 0.25s ease, transform 0.25s ease, opacity 0.2s ease;
     }
 
-    .proj-card::before {
+    .folio-card:hover {
+      border-color: var(--copper-rule);
+      transform: translateY(-2px);
+    }
+
+    .folio-card.featured {
+      grid-column: 1 / -1;
+      border-color: var(--copper-rule);
+      box-shadow: var(--shadow-folio);
+      padding: 30px 32px;
+    }
+
+    .folio-card.featured::before {
       content: '';
       position: absolute;
-      inset: 0;
-      background: radial-gradient(460px circle at var(--mx, 50%) var(--my, 50%), var(--copper-dim), transparent 48%);
-      opacity: 0;
-      transition: opacity 0.28s ease;
+      inset: 5px;
+      border: 1px solid var(--rule);
       pointer-events: none;
     }
 
-    .proj-card:hover::before {
-      opacity: 1;
+    .folio-card.highlighted {
+      border-color: var(--copper);
     }
 
-    .proj-card:hover {
-      transform: translateY(-2px);
-      border-color: var(--copper-border);
-    }
-
-    .proj-card.featured {
-      grid-column: 1 / -1;
-      border-color: var(--copper-border);
-      background: linear-gradient(155deg, var(--bg-surface) 0%, var(--bg-elevated) 100%);
-    }
-
-    .proj-card.highlighted {
-      border-color: var(--cyan);
-      box-shadow: 0 0 0 1px var(--cyan), var(--shadow-card);
-    }
-
-    .proj-card.dimmed {
+    .folio-card.dimmed {
       opacity: 0.30;
     }
 
-    .proj-card.hidden-by-filter {
+    .folio-card.hidden-by-filter {
       display: none;
     }
 
-    .proj-head {
+    .folio-head {
       display: flex;
       align-items: flex-start;
       justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .folio-title-row {
+      display: flex;
+      align-items: baseline;
       gap: 12px;
       flex-wrap: wrap;
     }
 
-    .proj-title-wrap {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      flex-wrap: wrap;
-    }
-
-    .proj-name {
+    .folio-name {
       margin: 0;
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: 20px;
-      font-weight: 700;
-      letter-spacing: -0.02em;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 26px;
+      font-weight: 600;
+      line-height: 1.1;
       color: var(--text-primary);
     }
 
-    .proj-card.featured .proj-name {
-      font-size: 24px;
+    .folio-card.featured .folio-name {
+      font-size: 32px;
     }
 
-    .proj-ext-link {
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 11px;
-      color: var(--cyan);
-      text-decoration: none;
-      border: 1px solid var(--cyan-border);
-      background: var(--cyan-dim);
-      padding: 2px 8px;
-      border-radius: 5px;
-      transition: opacity 0.16s ease;
-    }
-
-    .proj-ext-link:hover {
-      opacity: 0.85;
-    }
-
-    .proj-sub {
-      margin: 3px 0 0;
-      font-size: 12.8px;
-      font-weight: 500;
+    .folio-link {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-style: italic;
+      font-size: 15.5px;
       color: var(--copper);
+      text-decoration: none;
+      border-bottom: 1px solid var(--copper-rule);
+      padding-bottom: 1px;
     }
 
-    .proj-badge {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 10px;
-      font-weight: 600;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      padding: 4px 9px;
-      border-radius: 5px;
-      white-space: nowrap;
-      border: 1px solid var(--border-strong);
-      background: var(--bg-inset);
+    .folio-link:hover {
+      color: var(--copper-bright);
+    }
+
+    .folio-sub {
+      margin: 4px 0 0;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-style: italic;
+      font-size: 16px;
       color: var(--text-muted);
     }
 
-    .proj-badge.copper {
+    .folio-status {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 12.5px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
       color: var(--copper);
-      border-color: var(--copper-border);
-      background: var(--copper-dim);
+      border: 1px solid var(--copper-rule);
+      padding: 3px 10px;
+      white-space: nowrap;
     }
 
-    .proj-badge.cyan {
-      color: var(--cyan);
-      border-color: var(--cyan-border);
-      background: var(--cyan-dim);
-    }
-
-    .proj-lead {
-      margin: 0;
-      font-size: 13.8px;
+    .folio-lead {
+      margin: 2px 0 0;
+      font-size: 13.9px;
+      line-height: 1.66;
       color: var(--text-secondary);
-      line-height: 1.64;
     }
 
-    .proj-points {
-      margin: 0;
+    .folio-points {
+      margin: 2px 0 0;
       padding: 0;
       list-style: none;
       display: grid;
       gap: 8px;
     }
 
-    .proj-card.featured .proj-points {
+    .folio-card.featured .folio-points {
       grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 11px 24px;
+      gap: 11px 28px;
     }
 
-    .proj-points li {
+    .folio-points li {
       position: relative;
-      padding-left: 15px;
+      padding-left: 16px;
       font-size: 13.2px;
+      line-height: 1.58;
       color: var(--text-secondary);
-      line-height: 1.56;
     }
 
-    .proj-points li::before {
-      content: '';
+    .folio-points li::before {
+      content: '◆';
       position: absolute;
       left: 0;
-      top: 9px;
-      width: 5px;
-      height: 5px;
-      border-radius: 1px;
-      background: var(--cyan);
+      top: 1px;
+      font-size: 8px;
+      color: var(--copper);
     }
 
-    .proj-card.featured .proj-points li::before {
-      background: var(--copper);
-    }
-
-    .proj-points li strong {
+    .folio-points li strong {
       color: var(--text-primary);
       font-weight: 600;
     }
 
-    .tag-row {
+    .chip-row {
       display: flex;
       flex-wrap: wrap;
-      gap: 6px;
+      gap: 7px;
       margin-top: auto;
-      padding-top: 6px;
+      padding-top: 8px;
     }
 
-    .skill-chip {
-      border: 1px solid var(--border-subtle);
+    .craft-chip {
+      border: 1px solid var(--rule);
       background: var(--chip-bg);
       color: var(--chip-text);
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 10.8px;
+      font-family: 'Inter', sans-serif;
+      font-size: 11px;
       font-weight: 500;
-      padding: 4px 9px;
-      border-radius: 5px;
+      letter-spacing: 0.02em;
+      padding: 3px 9px;
       cursor: pointer;
-      transition: border-color 0.16s ease, color 0.16s ease, background-color 0.16s ease;
+      transition: border-color 0.18s ease, color 0.18s ease;
     }
 
-    .skill-chip:hover {
-      border-color: var(--cyan-border);
+    .craft-chip:hover {
+      border-color: var(--copper);
+      color: var(--copper);
+    }
+
+    .craft-chip.active {
+      background: var(--copper);
+      border-color: var(--copper);
+      color: #0A141F;
+    }
+
+    html[data-theme="light"] .craft-chip.active {
+      color: #F7F1E5;
+    }
+
+    /* Chronicle Timeline */
+    .chronicle {
+      border-top: 1px solid var(--rule);
+    }
+
+    .chronicle-row {
+      display: grid;
+      grid-template-columns: 168px 1fr;
+      gap: 28px;
+      padding: 22px 0;
+      border-bottom: 1px solid var(--rule);
+      align-items: baseline;
+    }
+
+    .chron-year {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-style: italic;
+      font-size: 19px;
+      font-weight: 500;
+      color: var(--copper);
+      white-space: nowrap;
+    }
+
+    .chron-title {
+      margin: 0;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 23px;
+      font-weight: 600;
+      line-height: 1.18;
       color: var(--text-primary);
     }
 
-    .skill-chip.active {
-      background: var(--cyan);
-      color: #0A0D12;
-      border-color: var(--cyan);
-      font-weight: 600;
+    .chron-org {
+      margin: 3px 0 6px;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-style: italic;
+      font-size: 15.5px;
+      color: var(--copper-bright);
     }
 
-    html[data-theme="light"] .skill-chip.active {
-      color: #FFFFFF;
+    .chron-desc {
+      margin: 0;
+      font-size: 13.6px;
+      line-height: 1.62;
+      color: var(--text-secondary);
+      max-width: 720px;
     }
 
-    /* Timeline */
-    .timeline-wrap {
-      position: relative;
-      padding-left: 28px;
+    /* Disciplines 2x2 Grid */
+    .disciplines-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .disc-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--rule);
+      padding: 24px 26px;
       display: flex;
       flex-direction: column;
-      gap: 14px;
+      gap: 10px;
+      transition: border-color 0.2s ease;
     }
 
-    .timeline-wrap::before {
-      content: '';
-      position: absolute;
-      left: 7px;
-      top: 10px;
-      bottom: 10px;
-      width: 1.5px;
-      background: linear-gradient(180deg, var(--copper) 0%, var(--cyan) 55%, var(--border-strong) 100%);
+    .disc-card:hover {
+      border-color: var(--copper-rule);
     }
 
-    .tl-item {
-      position: relative;
+    .disc-head {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+    }
+
+    .disc-roman {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 17px;
+      color: var(--copper);
+      flex-shrink: 0;
+    }
+
+    .disc-title {
+      margin: 0;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-style: italic;
+      font-size: 23px;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .disc-desc {
+      margin: 0;
+      font-size: 13.2px;
+      line-height: 1.58;
+      color: var(--text-muted);
+    }
+
+    /* Verified Honors, Certificates, Languages & References */
+    .honors-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+
+    .honor-card {
       background: var(--bg-surface);
-      border: 1px solid var(--border-subtle);
-      border-radius: 12px;
+      border: 1px solid var(--rule);
       padding: 18px 22px;
-      box-shadow: var(--shadow-card);
-      transition: border-color 0.18s ease, transform 0.18s ease;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
     }
 
-    .tl-item:hover {
-      border-color: var(--copper-border);
-      transform: translateX(3px);
-    }
-
-    .tl-node {
-      position: absolute;
-      left: -26.5px;
-      top: 22px;
-      width: 12px;
-      height: 12px;
-      border-radius: 3px;
-      background: var(--bg-base);
-      border: 2px solid var(--copper);
-    }
-
-    .tl-item.cyan .tl-node {
-      border-color: var(--cyan);
-    }
-
-    .tl-top {
+    .honor-top {
       display: flex;
       align-items: baseline;
       justify-content: space-between;
       gap: 12px;
-      flex-wrap: wrap;
-      margin-bottom: 4px;
     }
 
-    .tl-title {
-      margin: 0;
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: 16.5px;
-      font-weight: 700;
+    .honor-year {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      color: var(--copper);
+    }
+
+    .honor-rank {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-style: italic;
+      font-size: 15.5px;
+      color: var(--copper-bright);
+    }
+
+    .honor-title {
+      margin: 2px 0 0;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 20px;
+      font-weight: 600;
+      line-height: 1.24;
       color: var(--text-primary);
     }
 
-    .tl-org {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 11.5px;
-      color: var(--cyan);
-      margin-bottom: 6px;
+    .honor-org {
+      font-size: 12.5px;
+      color: var(--text-muted);
     }
 
-    .tl-item:not(.cyan) .tl-org {
-      color: var(--copper);
-    }
-
-    .tl-year {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 11px;
-      font-weight: 600;
-      color: var(--copper);
-      background: var(--copper-dim);
-      border: 1px solid var(--copper-border);
-      padding: 2px 9px;
-      border-radius: 5px;
-      white-space: nowrap;
-    }
-
-    .tl-item.cyan .tl-year {
-      color: var(--cyan);
-      background: var(--cyan-dim);
-      border-color: var(--cyan-border);
-    }
-
-    .tl-desc {
-      margin: 0;
-      font-size: 13.4px;
-      color: var(--text-secondary);
-      line-height: 1.58;
-    }
-
-    /* Capabilities 2x2 Grid */
-    .stack-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
+    .dossier-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
       gap: 16px;
-    }
-
-    .stack-card {
-      background: var(--bg-surface);
-      border: 1px solid var(--border-subtle);
-      border-radius: 14px;
-      padding: 22px 24px;
-      box-shadow: var(--shadow-card);
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-      position: relative;
-      transition: border-color 0.2s ease;
-    }
-
-    .stack-card:hover {
-      border-color: var(--cyan-border);
-    }
-
-    .stack-card-head {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .stack-code {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 10.5px;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      color: var(--cyan);
-      background: var(--cyan-dim);
-      border: 1px solid var(--cyan-border);
-      padding: 2px 7px;
-      border-radius: 4px;
-      flex-shrink: 0;
-    }
-
-    .stack-card.copper .stack-code {
-      color: var(--copper);
-      background: var(--copper-dim);
-      border-color: var(--copper-border);
-    }
-
-    .stack-title {
-      margin: 0;
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: 16.5px;
-      font-weight: 700;
-      color: var(--text-primary);
-    }
-
-    .stack-desc {
-      margin: 0;
-      font-size: 13px;
-      color: var(--text-muted);
-      line-height: 1.54;
-    }
-
-    /* Verified Honors & Certificates Grid */
-    .certs-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 14px;
-      margin-bottom: 18px;
-    }
-
-    .cert-card {
-      background: var(--bg-surface);
-      border: 1px solid var(--border-subtle);
-      border-radius: 12px;
-      padding: 16px 20px;
-      box-shadow: var(--shadow-card);
-      display: flex;
-      flex-direction: column;
-      gap: 5px;
-    }
-
-    .cert-top {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-    }
-
-    .cert-year {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 11px;
-      font-weight: 700;
-      color: var(--copper);
-    }
-
-    .cert-badge {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 9.5px;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--cyan);
-      background: var(--cyan-dim);
-      border: 1px solid var(--cyan-border);
-      padding: 2px 6px;
-      border-radius: 4px;
-    }
-
-    .cert-title {
-      margin: 0;
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: 15px;
-      font-weight: 700;
-      color: var(--text-primary);
-      line-height: 1.35;
-    }
-
-    .cert-org {
-      font-size: 12.6px;
-      color: var(--text-muted);
-    }
-
-    .cert-cta-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 14px;
       flex-wrap: wrap;
-      background: var(--bg-surface);
-      border: 1px solid var(--copper-border);
-      border-radius: 12px;
-      padding: 14px 18px;
-      margin-bottom: 18px;
+      border-top: 1px solid var(--copper-rule);
+      border-bottom: 1px solid var(--copper-rule);
+      padding: 16px 0;
+      margin-bottom: 24px;
     }
 
-    .cert-cta-text {
-      font-size: 13.2px;
+    .dossier-text {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 17px;
       color: var(--text-secondary);
+      max-width: 680px;
     }
 
-    .cert-cta-text strong {
+    .dossier-text strong {
       color: var(--text-primary);
     }
 
-    /* Lower Split: Languages & References */
-    .bottom-grid {
+    .lower-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 16px;
+      gap: 24px;
     }
 
     .panel-card {
       background: var(--bg-surface);
-      border: 1px solid var(--border-subtle);
-      border-radius: 14px;
-      padding: 20px 24px;
-      box-shadow: var(--shadow-card);
+      border: 1px solid var(--rule);
+      padding: 22px 26px;
     }
 
     .panel-title {
       margin: 0 0 12px;
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: 15.5px;
-      font-weight: 700;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-style: italic;
+      font-size: 22px;
+      font-weight: 600;
       color: var(--text-primary);
     }
 
@@ -1247,8 +1087,8 @@
       align-items: baseline;
       gap: 12px;
       padding: 9px 0;
-      border-bottom: 1px solid var(--border-subtle);
-      font-size: 13.2px;
+      border-bottom: 1px solid var(--rule);
+      font-size: 13.4px;
     }
 
     .lang-item:last-child {
@@ -1257,20 +1097,21 @@
     }
 
     .lang-name {
-      font-weight: 600;
+      font-weight: 500;
       color: var(--text-primary);
     }
 
     .lang-desc {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 11.2px;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-style: italic;
+      font-size: 15.5px;
       color: var(--text-muted);
       text-align: right;
     }
 
     .ref-item {
       padding: 10px 0;
-      border-bottom: 1px solid var(--border-subtle);
+      border-bottom: 1px solid var(--rule);
     }
 
     .ref-item:last-of-type {
@@ -1278,8 +1119,9 @@
     }
 
     .ref-name {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 19px;
       font-weight: 600;
-      font-size: 14px;
       color: var(--text-primary);
     }
 
@@ -1291,49 +1133,50 @@
 
     .ref-note {
       margin: 10px 0 0;
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 10.8px;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-style: italic;
+      font-size: 14.5px;
       color: var(--text-muted);
-      line-height: 1.5;
+      line-height: 1.48;
     }
 
     /* Footer */
     .site-footer {
-      border-top: 1px solid var(--border-subtle);
+      border-top: 1px solid var(--rule);
       padding-top: 20px;
       display: flex;
       justify-content: space-between;
       align-items: center;
       flex-wrap: wrap;
-      gap: 10px;
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 11px;
+      gap: 12px;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 15px;
       color: var(--text-muted);
     }
 
     .site-footer a {
       color: var(--copper);
       text-decoration: none;
+      font-style: italic;
     }
 
-    /* Copy Toast */
     .toast {
       position: fixed;
       bottom: 24px;
       left: 50%;
-      transform: translateX(-50%) translateY(16px);
-      background: var(--toast-bg);
-      color: #F3F4F6;
-      border: 1px solid var(--copper-border);
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 12px;
-      padding: 9px 16px;
-      border-radius: 8px;
-      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+      transform: translateX(-50%) translateY(14px);
+      background: var(--bg-elevated);
+      color: var(--text-primary);
+      border: 1px solid var(--copper-rule);
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-style: italic;
+      font-size: 16px;
+      padding: 8px 20px;
       opacity: 0;
       pointer-events: none;
-      transition: opacity 0.2s ease, transform 0.2s ease;
+      transition: opacity 0.22s ease, transform 0.22s ease;
       z-index: 150;
+      box-shadow: var(--shadow-folio);
     }
 
     .toast.show {
@@ -1342,26 +1185,29 @@
     }
 
     /* Responsive */
-    @media (max-width: 920px) {
+    @media (max-width: 900px) {
       .hero {
         grid-template-columns: 1fr;
-        gap: 32px;
+        gap: 34px;
       }
-      .portrait-wrap {
-        max-width: 380px;
+      .portrait-mat {
+        max-width: 360px;
         width: 100%;
         margin: 0 auto;
       }
-      .telemetry-strip {
+      .metrics-bar {
         grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px 0;
       }
-      .projects-grid,
-      .stack-grid,
-      .certs-grid,
-      .bottom-grid {
+      .metric-cell:nth-child(2) { border-right: none; }
+      .metric-cell:nth-child(3) { padding-left: 0; }
+      .works-grid,
+      .disciplines-grid,
+      .honors-grid,
+      .lower-grid {
         grid-template-columns: 1fr;
       }
-      .proj-card.featured .proj-points {
+      .folio-card.featured .folio-points {
         grid-template-columns: 1fr;
       }
       .nav-links {
@@ -1369,27 +1215,43 @@
       }
     }
 
-    @media (max-width: 560px) {
+    @media (max-width: 600px) {
       .container {
-        padding: 28px 16px 56px;
+        padding: 32px 16px 60px;
         gap: 44px;
       }
       .topbar-inner {
-        padding: 10px 14px;
+        padding: 11px 16px;
       }
-      .contact-grid,
-      .telemetry-strip {
+      .contact-grid {
         grid-template-columns: 1fr;
       }
-      .proj-card {
-        padding: 20px;
+      .contact-item {
+        border-right: none !important;
+        padding-left: 2px !important;
+        border-bottom: 1px solid var(--rule);
+      }
+      .contact-item:last-child { border-bottom: none; }
+      .metrics-bar {
+        grid-template-columns: 1fr;
+      }
+      .metric-cell {
+        border-right: none;
+        padding-left: 0;
+      }
+      .chronicle-row {
+        grid-template-columns: 1fr;
+        gap: 4px;
+      }
+      .mv-trace {
+        display: none;
       }
     }
 
-    /* Executive A4 Print Stylesheet */
+    /* Classical A4 Print Layout */
     @page {
       size: A4;
-      margin: 10mm 11mm;
+      margin: 11mm 12mm;
     }
 
     @media print {
@@ -1403,18 +1265,17 @@
       html, body {
         background: #FFFFFF !important;
         background-image: none !important;
-        color: #111318 !important;
+        color: #152B41 !important;
       }
 
-      body::before,
-      .scroll-progress,
+      .scroll-rule,
       .topbar,
       .filter-bar,
       .photo-toggle,
-      .copy-icon-btn,
+      .copy-btn,
       .toast,
-      .bracket,
-      .cert-cta-row {
+      .dossier-bar,
+      .diamond {
         display: none !important;
       }
 
@@ -1436,195 +1297,124 @@
       }
 
       .hero-name {
-        font-size: 32px !important;
-        color: #0D1117 !important;
-      }
-
-      .hero-name .surname {
-        color: #B45309 !important;
+        font-size: 38px !important;
+        color: #152B41 !important;
       }
 
       .hero-role {
-        font-size: 11px !important;
-        color: #0284C7 !important;
+        font-size: 14px !important;
+        color: #A46133 !important;
       }
 
-      .hero-statement {
-        font-size: 10.5px !important;
-        color: #374151 !important;
+      .hero-epigraph {
+        font-size: 12.5px !important;
+        border-left-color: #A46133 !important;
+      }
+
+      .hero-summary {
+        font-size: 10.2px !important;
         line-height: 1.48 !important;
-        border-left-color: #B45309 !important;
       }
 
       .contact-grid {
         grid-template-columns: repeat(2, 1fr) !important;
-        gap: 6px !important;
       }
 
-      .contact-tile {
-        background: #F8F7F4 !important;
-        border: 1px solid #DDD8CE !important;
-        color: #1F2937 !important;
-        padding: 5px 8px !important;
+      .contact-item {
+        padding: 4px 8px 4px 0 !important;
         font-size: 9.8px !important;
+        color: #243547 !important;
       }
 
-      .portrait-wrap {
-        padding: 0 !important;
-      }
-
-      .portrait-card {
+      .portrait-mat {
+        padding: 5px !important;
+        box-shadow: none !important;
+        border-color: #C79A73 !important;
         background: #FFFFFF !important;
-        border: 1px solid #DDD8CE !important;
-        box-shadow: none !important;
-        padding: 4px !important;
-        border-radius: 10px !important;
       }
 
-      /* Always print the studio portrait */
-      #photo-studio {
-        opacity: 1 !important;
-        display: block !important;
-      }
+      #photo-studio { opacity: 1 !important; display: block !important; }
+      #photo-field { display: none !important; }
 
-      #photo-field {
-        display: none !important;
-      }
-
-      .portrait-bar {
-        padding: 4px 2px 0 !important;
-        font-size: 8.5px !important;
-      }
-
-      .telemetry-strip {
-        grid-template-columns: repeat(4, 1fr) !important;
-        gap: 8px !important;
-      }
-
-      .metric-box {
-        background: #F8F7F4 !important;
-        border: 1px solid #DDD8CE !important;
-        box-shadow: none !important;
-        padding: 8px 10px !important;
-        border-radius: 8px !important;
-      }
-
-      .metric-value {
-        font-size: 14px !important;
-        color: #111318 !important;
-      }
-
-      .metric-sub {
+      .portrait-caption {
         font-size: 9px !important;
-        color: #4B5563 !important;
+        padding-top: 4px !important;
       }
 
-      .sec-header {
+      .metrics-bar {
+        grid-template-columns: repeat(4, 1fr) !important;
+        padding: 10px 0 !important;
+      }
+
+      .metric-value { font-size: 17px !important; }
+      .metric-label { font-size: 11px !important; }
+      .metric-sub { font-size: 8.5px !important; }
+
+      .movement-head {
         margin-bottom: 10px !important;
-        padding-bottom: 5px !important;
-        border-bottom-color: #D6D2C7 !important;
       }
 
-      .sec-title {
-        font-size: 15px !important;
-        color: #111318 !important;
-      }
+      .mv-title { font-size: 18px !important; }
+      .mv-numeral { font-size: 15px !important; }
 
-      .projects-grid {
+      .works-grid {
         grid-template-columns: 1fr !important;
         gap: 8px !important;
       }
 
-      .proj-card,
-      .tl-item,
-      .stack-card,
-      .cert-card,
+      .folio-card,
+      .disc-card,
+      .honor-card,
       .panel-card {
-        background: #FCFBFA !important;
-        border: 1px solid #DCD7CC !important;
+        background: #FCFBF8 !important;
+        border: 1px solid #D9CFC0 !important;
         box-shadow: none !important;
         padding: 10px 14px !important;
-        border-radius: 8px !important;
         break-inside: avoid;
         page-break-inside: avoid;
-        opacity: 1 !important;
       }
 
-      .proj-card.hidden-by-filter {
-        display: flex !important;
-      }
+      .folio-card.hidden-by-filter { display: flex !important; }
+      .folio-card.featured .folio-points { grid-template-columns: repeat(2, 1fr) !important; gap: 5px 14px !important; }
+      .folio-name { font-size: 16px !important; }
+      .folio-card.featured .folio-name { font-size: 18px !important; }
+      .folio-lead, .folio-points li, .chron-desc, .disc-desc { font-size: 9.8px !important; line-height: 1.42 !important; color: #344252 !important; }
+      .craft-chip { font-size: 8.5px !important; padding: 2px 6px !important; }
 
-      .proj-card.featured .proj-points {
-        grid-template-columns: repeat(2, 1fr) !important;
-        gap: 5px 14px !important;
-      }
+      .chronicle-row { grid-template-columns: 118px 1fr !important; gap: 14px !important; padding: 9px 0 !important; break-inside: avoid; }
+      .chron-year { font-size: 12.5px !important; }
+      .chron-title { font-size: 14px !important; }
+      .chron-org { font-size: 10.5px !important; }
 
-      .proj-name {
-        font-size: 13.5px !important;
-      }
-
-      .proj-card.featured .proj-name {
-        font-size: 15px !important;
-      }
-
-      .proj-lead,
-      .proj-points li,
-      .tl-desc,
-      .stack-desc,
-      .ref-role {
-        font-size: 10px !important;
-        line-height: 1.42 !important;
-        color: #374151 !important;
-      }
-
-      .skill-chip {
-        background: #F1EFE9 !important;
-        border: 1px solid #D9D4C8 !important;
-        color: #1F2937 !important;
-        font-size: 8.5px !important;
-        padding: 2px 6px !important;
-      }
-
-      .timeline-wrap {
-        gap: 8px !important;
-        padding-left: 20px !important;
-      }
-
-      .tl-node {
-        left: -19px !important;
-        top: 14px !important;
-        background: #FFFFFF !important;
-      }
-
-      .stack-grid,
-      .certs-grid,
-      .bottom-grid {
+      .disciplines-grid,
+      .honors-grid,
+      .lower-grid {
         grid-template-columns: repeat(2, 1fr) !important;
         gap: 8px !important;
       }
 
       .site-footer {
+        font-size: 10px !important;
         padding-top: 8px !important;
-        font-size: 9px !important;
       }
     }
   </style>
 </head>
 <body>
-  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  <div class="scroll-rule" id="scroll-rule" aria-hidden="true"></div>
 
-  <!-- Sticky Precision Topbar -->
+  <!-- Minimal Classical Header -->
   <header class="topbar">
     <div class="topbar-inner">
       <a href="#top" class="brand">
-        <span class="brand-monogram">E<span>G</span></span>
+        <span class="brand-mark">E·G</span>
         <span class="brand-name">Emir Ghasemi</span>
       </a>
 
-      <nav class="nav-links" aria-label="Sections">
-        <a href="#projects" id="nav-projects">Systems</a>
-        <a href="#experience" id="nav-experience">Experience</a>
-        <a href="#capabilities" id="nav-capabilities">Capabilities</a>
+      <nav class="nav-links" aria-label="Movements">
+        <a href="#works" id="nav-works">Works</a>
+        <a href="#chronicle" id="nav-chronicle">Chronicle</a>
+        <a href="#disciplines" id="nav-disciplines">Disciplines</a>
         <a href="#credentials" id="nav-credentials">Credentials</a>
       </nav>
 
@@ -1635,109 +1425,111 @@
         </div>
 
         <button type="button" id="btn-theme" class="ctrl-btn" aria-label="Toggle theme">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
-          <span id="theme-label">Light</span>
+          <span id="theme-label">Parchment</span>
         </button>
 
         <a href="Emir%20Ghasemi%20cv2026.pdf" target="_blank" rel="noopener noreferrer" class="ctrl-btn">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
-          <span id="certs-btn-label">Certificates (PDF)</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+          <span id="certs-btn-label">Dossier (PDF)</span>
         </a>
 
         <button type="button" id="btn-print" class="ctrl-btn ctrl-btn-primary">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
-          <span id="print-label">Export A4 PDF</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+          <span id="print-label">Export A4</span>
         </button>
       </div>
     </div>
   </header>
 
   <main class="container" id="top">
-    <!-- Hero Section -->
+    <!-- Hero Monograph -->
     <section class="hero reveal in-view">
       <div class="hero-left">
-        <div class="telemetry-line">
-          <span class="status-dot" aria-hidden="true"></span>
-          <span id="ui-telemetry">Karabük, Türkiye · Software Engineering · Born 2007, Tehran</span>
-        </div>
+        <div class="eyebrow" id="ui-eyebrow">Karabük, Türkiye · Born 2007</div>
 
         <h1 class="hero-name">
           Emir
-          <span class="surname">Ghasemi</span>
+          <span>Ghasemi</span>
         </h1>
 
         <p class="hero-role" id="ui-role">
-          Robotics, Computer Vision, Embedded &amp; Network Systems Engineer
+          Robotics, Computer Vision, Embedded &amp; Network Systems
         </p>
 
-        <p class="hero-statement" id="ui-statement"></p>
+        <blockquote class="hero-epigraph" id="ui-epigraph">
+          “Following a signal twice — once through the code, and once along a copper trace.”
+        </blockquote>
+
+        <p class="hero-summary" id="ui-summary"></p>
 
         <div class="contact-grid">
-          <div class="contact-tile">
-            <a class="contact-tile-left" href="mailto:emir.ghasemi1524@gmail.com" style="text-decoration:none;color:inherit;">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-              <span class="contact-tile-text">emir.ghasemi1524@gmail.com</span>
+          <div class="contact-item">
+            <a class="contact-left" href="mailto:emir.ghasemi1524@gmail.com">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              <span class="contact-text">emir.ghasemi1524@gmail.com</span>
             </a>
-            <button type="button" class="copy-icon-btn" id="btn-copy-email" title="Copy email">Copy</button>
+            <button type="button" class="copy-btn" id="btn-copy-email">Copy</button>
           </div>
 
-          <a class="contact-tile cyan-icon" href="https://github.com/emirezio" target="_blank" rel="noopener noreferrer">
-            <span class="contact-tile-left">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
-              <span class="contact-tile-text">github.com/emirezio</span>
+          <a class="contact-item" href="https://github.com/emirezio" target="_blank" rel="noopener noreferrer">
+            <span class="contact-left">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+              <span class="contact-text">github.com/emirezio</span>
             </span>
           </a>
 
-          <a class="contact-tile" href="https://www.linkedin.com/in/emir-ghasemi-93b742416/" target="_blank" rel="noopener noreferrer">
-            <span class="contact-tile-left">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-              <span class="contact-tile-text">linkedin.com/in/emir-ghasemi</span>
+          <a class="contact-item" href="https://www.linkedin.com/in/emir-ghasemi-93b742416/" target="_blank" rel="noopener noreferrer">
+            <span class="contact-left">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+              <span class="contact-text">linkedin.com/in/emir-ghasemi</span>
             </span>
           </a>
 
-          <div class="contact-tile cyan-icon">
-            <span class="contact-tile-left">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
-              <span class="contact-tile-text" id="ui-location">Karabük, Türkiye</span>
+          <div class="contact-item">
+            <span class="contact-left">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span class="contact-text" id="ui-location">Karabük, Türkiye</span>
             </span>
           </div>
         </div>
       </div>
 
-      <!-- Precision-Framed Portrait with Studio / Field Toggle -->
-      <div class="portrait-wrap">
-        <span class="bracket tl" aria-hidden="true"></span>
-        <span class="bracket tr" aria-hidden="true"></span>
-        <span class="bracket bl" aria-hidden="true"></span>
-        <span class="bracket br" aria-hidden="true"></span>
+      <!-- Gallery-Matted Chiaroscuro Portrait -->
+      <div class="portrait-mat">
+        <span class="diamond tl" aria-hidden="true"></span>
+        <span class="diamond tr" aria-hidden="true"></span>
+        <span class="diamond bl" aria-hidden="true"></span>
+        <span class="diamond br" aria-hidden="true"></span>
 
-        <div class="portrait-card">
-          <div class="portrait-viewport">
-            <img id="photo-studio" src="avatar.png" alt="Emir Ghasemi — Studio Portrait" />
-            <img id="photo-field" src="Emir.jpeg" alt="Emir Ghasemi — Motorcycle Field Photo" class="photo-hidden" />
-          </div>
-          <div class="portrait-bar">
-            <span id="ui-photo-caption">EG // 2026 PROFILE</span>
-            <div class="photo-toggle" role="group" aria-label="Portrait view">
-              <button type="button" id="btn-photo-studio" class="active">Studio</button>
-              <button type="button" id="btn-photo-field">Field</button>
-            </div>
+        <div class="portrait-frame">
+          <img id="photo-studio" src="avatar.png" alt="Emir Ghasemi — Studio Portrait" />
+          <img id="photo-field" src="Emir.jpeg" alt="Emir Ghasemi — Motolink Field Photograph" class="photo-hidden" />
+        </div>
+
+        <div class="portrait-caption">
+          <span id="ui-photo-caption">Chiaroscuro Portrait · 2026</span>
+          <div class="photo-toggle" role="group" aria-label="Portrait view">
+            <button type="button" id="btn-photo-studio" class="active">Portrait</button>
+            <button type="button" id="btn-photo-field">Field</button>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Impact Telemetry Strip -->
-    <section class="telemetry-strip reveal in-view" id="telemetry-strip" aria-label="Key highlights"></section>
+    <!-- Classic Hairline Metrics -->
+    <section class="metrics-bar reveal in-view" id="metrics-bar" aria-label="Highlights"></section>
 
-    <!-- Ventures & Engineering Systems -->
-    <section id="projects" class="reveal">
-      <div class="sec-header">
-        <div class="sec-title-group">
-          <span class="sec-index">01</span>
-          <h2 class="sec-title" id="sec-projects-title">Ventures &amp; Engineering Systems</h2>
-        </div>
-        <span class="sec-sub" id="sec-projects-sub">5 Real-World Builds</span>
+    <!-- I ◆ Ventures & Engineering Works -->
+    <section id="works" class="reveal">
+      <div class="movement-head">
+        <span class="mv-numeral">I</span>
+        <span class="mv-diamond" aria-hidden="true"></span>
+        <h2 class="mv-title" id="sec-works-title">Ventures &amp; Engineering Works</h2>
+        <svg class="mv-trace" viewBox="0 0 420 30" preserveAspectRatio="xMaxYMid meet" aria-hidden="true">
+          <path d="M0 15 H340 l8 -8 h44 M314 15 l8 8 h88"/>
+          <circle cx="395" cy="7" r="2.6"/>
+          <circle cx="413" cy="23" r="2.6"/>
+        </svg>
       </div>
 
       <div class="filter-bar">
@@ -1748,54 +1540,64 @@
         </div>
       </div>
 
-      <div class="projects-grid" id="projects-container"></div>
+      <div class="works-grid" id="works-container"></div>
     </section>
 
-    <!-- Experience & Education Timeline -->
-    <section id="experience" class="reveal">
-      <div class="sec-header">
-        <div class="sec-title-group">
-          <span class="sec-index">02</span>
-          <h2 class="sec-title" id="sec-timeline-title">Experience &amp; Education</h2>
-        </div>
-        <span class="sec-sub" id="sec-timeline-sub">2018 — Present</span>
+    <!-- II ◆ Experience & Education -->
+    <section id="chronicle" class="reveal">
+      <div class="movement-head">
+        <span class="mv-numeral">II</span>
+        <span class="mv-diamond" aria-hidden="true"></span>
+        <h2 class="mv-title" id="sec-chronicle-title">Experience &amp; Education</h2>
+        <svg class="mv-trace" viewBox="0 0 420 30" preserveAspectRatio="xMaxYMid meet" aria-hidden="true">
+          <path d="M0 15 H360 l8 -8 h42"/>
+          <circle cx="413" cy="7" r="2.6"/>
+          <path d="M298 15 l7 7 h34"/>
+          <circle cx="342" cy="22" r="2.2"/>
+        </svg>
       </div>
-      <div class="timeline-wrap" id="timeline-container"></div>
+      <div class="chronicle" id="chronicle-container"></div>
     </section>
 
-    <!-- Technical Capabilities -->
-    <section id="capabilities" class="reveal">
-      <div class="sec-header">
-        <div class="sec-title-group">
-          <span class="sec-index">03</span>
-          <h2 class="sec-title" id="sec-skills-title">Technical Capabilities</h2>
-        </div>
-        <span class="sec-sub" id="sec-skills-sub">AI · Robotics · PCB · Networks</span>
+    <!-- III ◆ Craft & Disciplines -->
+    <section id="disciplines" class="reveal">
+      <div class="movement-head">
+        <span class="mv-numeral">III</span>
+        <span class="mv-diamond" aria-hidden="true"></span>
+        <h2 class="mv-title" id="sec-disc-title">Craft &amp; Disciplines</h2>
+        <svg class="mv-trace" viewBox="0 0 420 30" preserveAspectRatio="xMaxYMid meet" aria-hidden="true">
+          <path d="M0 15 H328 l8 -8 h30 l7 7 h36"/>
+          <circle cx="412" cy="14" r="2.6"/>
+          <path d="M342 15 l8 8 h44"/>
+          <circle cx="397" cy="23" r="2.3"/>
+        </svg>
       </div>
-      <div class="stack-grid" id="skills-container"></div>
+      <div class="disciplines-grid" id="disciplines-container"></div>
     </section>
 
-    <!-- Verified Honors, Certificates, Languages & References -->
+    <!-- IV ◆ Honors, Languages & References -->
     <section id="credentials" class="reveal">
-      <div class="sec-header">
-        <div class="sec-title-group">
-          <span class="sec-index">04</span>
-          <h2 class="sec-title" id="sec-cred-title">Verified Honors, Languages &amp; References</h2>
-        </div>
-        <span class="sec-sub" id="sec-cred-sub">Official Documentation</span>
+      <div class="movement-head">
+        <span class="mv-numeral">IV</span>
+        <span class="mv-diamond" aria-hidden="true"></span>
+        <h2 class="mv-title" id="sec-cred-title">Honors, Languages &amp; References</h2>
+        <svg class="mv-trace" viewBox="0 0 420 30" preserveAspectRatio="xMaxYMid meet" aria-hidden="true">
+          <path d="M0 15 H344 l8 -8 h38 M296 15 l8 8 h42 l8 -8 h56"/>
+          <circle cx="393" cy="7" r="2.6"/>
+          <circle cx="413" cy="15" r="2.6"/>
+        </svg>
       </div>
 
-      <div class="certs-grid" id="certs-container"></div>
+      <div class="honors-grid" id="honors-container"></div>
 
-      <div class="cert-cta-row">
-        <span class="cert-cta-text" id="cert-cta-text"></span>
-        <a href="Emir%20Ghasemi%20cv2026.pdf" target="_blank" rel="noopener noreferrer" class="ctrl-btn ctrl-btn-primary" id="cert-cta-link">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-          <span id="cert-cta-btn">Open Official PDF</span>
+      <div class="dossier-bar">
+        <span class="dossier-text" id="dossier-text"></span>
+        <a href="Emir%20Ghasemi%20cv2026.pdf" target="_blank" rel="noopener noreferrer" class="ctrl-btn ctrl-btn-primary">
+          <span id="dossier-btn">Open Official Dossier (PDF)</span>
         </a>
       </div>
 
-      <div class="bottom-grid">
+      <div class="lower-grid">
         <div class="panel-card">
           <h3 class="panel-title" id="ui-lang-title">Languages</h3>
           <div id="languages-container"></div>
@@ -1808,8 +1610,8 @@
     </section>
 
     <footer class="site-footer">
-      <span>EMIR GHASEMI · <a href="https://github.com/emirezio" target="_blank" rel="noopener noreferrer">GITHUB.COM/EMIREZIO</a></span>
-      <span id="ui-footer-note">Click any skill chip to cross-highlight systems · Executive A4 print ready</span>
+      <span>Emir Ghasemi &nbsp;·&nbsp; <a href="https://github.com/emirezio" target="_blank" rel="noopener noreferrer">github.com/emirezio</a></span>
+      <span id="ui-footer-note">Select any discipline tag to cross-highlight related works · Ready for A4 archival print</span>
     </footer>
   </main>
 
@@ -1818,68 +1620,64 @@
   <script>
     const DATA = {
       en: {
-        navProjects: 'Systems',
-        navExperience: 'Experience',
-        navCapabilities: 'Capabilities',
+        navWorks: 'Works',
+        navChronicle: 'Chronicle',
+        navDisciplines: 'Disciplines',
         navCredentials: 'Credentials',
-        themeToLight: 'Light',
-        themeToDark: 'Dark',
-        certsBtn: 'Certificates (PDF)',
-        printLabel: 'Export A4 PDF',
-        telemetry: 'Karabük, Türkiye · Software Engineering · Born 2007, Tehran',
-        role: 'Robotics, Computer Vision, Embedded & Network Systems Engineer',
-        statement: `Two-time robotics champion and founder-minded systems engineer building from <strong>copper traces and real-time firmware</strong> up to <strong>industrial computer vision (VLMs/ONNX), custom LAN protocols, and zero-downtime network infrastructure</strong>. Focused on shipped production systems, field validation, and end-to-end technical ownership.`,
+        themeToLight: 'Parchment',
+        themeToDark: 'Nocturne',
+        certsBtn: 'Dossier (PDF)',
+        printLabel: 'Export A4',
+        eyebrow: 'Karabük, Türkiye · Born 2007, Tehran',
+        role: 'Robotics, Computer Vision, Embedded & Network Systems',
+        epigraph: '“Following a signal twice — once through the code, and once along a copper trace.”',
+        summary: 'Software Engineering student at Karabük University and two-time robotics champion working across industrial computer vision (VLMs &amp; ONNX Runtime), real-time C++/RTOS &amp; ROS control, KiCad PCB design, and enterprise network infrastructure.',
         location: 'Karabük, Türkiye',
         copyBtn: 'Copy',
-        copiedToast: 'Email copied to clipboard',
-        photoStudio: 'Studio',
+        copiedToast: 'Email address copied',
+        photoStudio: 'Portrait',
         photoField: 'Field',
-        photoCaptionStudio: 'EG // STUDIO PORTRAIT',
-        photoCaptionField: 'EG // MOTOLINK FIELD',
-        secProjectsTitle: 'Ventures & Engineering Systems',
-        secProjectsSub: '5 Real-World Builds',
-        secTimelineTitle: 'Experience & Education',
-        secTimelineSub: '2018 — Present',
-        secSkillsTitle: 'Technical Capabilities',
-        secSkillsSub: 'AI · Robotics · PCB · Networks',
-        secCredTitle: 'Verified Honors, Languages & References',
-        secCredSub: 'Official Documentation',
+        photoCaptionStudio: 'Chiaroscuro Portrait · 2026',
+        photoCaptionField: 'Motolink Field Study · Archive',
+        secWorksTitle: 'Ventures & Engineering Works',
+        secChronicleTitle: 'Experience & Education',
+        secDiscTitle: 'Craft & Disciplines',
+        secCredTitle: 'Honors, Languages & References',
         langTitle: 'Languages',
         refTitle: 'References',
-        refNote: 'Direct contact details are available upon request or inside the official translated certificate dossier PDF.',
-        certCtaText: '<strong>Official Translated Certificates:</strong> Judiciary-certified English &amp; Turkish translations of RobotiCup, Kharazmi, ACECR Python (100/100) and technical training documents.',
-        certCtaBtn: 'Open Official PDF',
-        footerNote: 'Click any skill chip to cross-highlight systems · Executive A4 print ready',
+        refNote: 'Direct contact details are available upon request or inside the judiciary-certified dossier PDF.',
+        dossierText: '<strong>Official Translated Dossier:</strong> Judiciary-certified English &amp; Turkish translations of RobotiCup, Kharazmi, ACECR Python (100/100), and technical training certificates.',
+        dossierBtn: 'Open Official Dossier (PDF)',
+        footerNote: 'Select any discipline tag to cross-highlight related works · Ready for A4 archival print',
         clearTag: 'Clear',
-        tagPrefix: 'Filter:',
+        tagPrefix: 'Filtering by:',
         metrics: [
-          { value: '2× 1st Place', label: 'Robotics Championships', sub: 'Tehran Univ. RobotiCup & Provincial', accent: 'copper' },
-          { value: '5 Provinces', label: 'Motolink Dealer Network', sub: 'Direct contracts · Cardless financing', accent: 'cyan' },
-          { value: 'Atoms → Bits', label: 'Full-Stack Hardware', sub: 'KiCad · RTOS/ROS · VLMs · Enterprise LAN', accent: 'copper' },
-          { value: '4 Languages', label: 'Cross-Region Fluency', sub: 'AZ / TR · Persian · Technical English', accent: 'cyan' }
+          { value: '2× 1st', label: 'Robotics Champion', sub: 'Tehran Univ. RobotiCup & Provincial' },
+          { value: '5 Provinces', label: 'Motolink Network', sub: 'Flagship dealers · Cardless terms' },
+          { value: 'Code & Copper', label: 'Full-Stack Craft', sub: 'KiCad · RTOS/ROS · VLMs · LAN' },
+          { value: '4 Languages', label: 'Cross-Region Fluency', sub: 'AZ / TR · Persian · Technical EN' }
         ],
         categories: [
-          { id: 'all', label: 'All' },
+          { id: 'all', label: 'All Works' },
           { id: 'venture', label: 'Venture' },
           { id: 'ai', label: 'AI & Vision' },
           { id: 'network', label: 'Network & Systems' }
         ],
-        projects: [
+        works: [
           {
             id: 'motolink',
             featured: true,
             category: 'venture',
             name: 'Motolink Group',
-            subtitle: 'Online Motorcycle Marketplace & Cardless Financing Platform (2022 — 2024)',
-            badge: 'Stealth Hiatus · Relaunch Planned',
-            badgeClass: 'copper',
+            subtitle: 'Online Motorcycle Marketplace & Cardless Financing Platform · 2022–2024',
+            status: 'Relaunch Planned',
             repoUrl: '',
-            lead: 'Flagship venture built to modernize motorcycle retail online — uniting a 5-province flagship dealer network, original 360° media production, data-backed spec testing, and credit-card-free installment purchasing.',
+            lead: 'A flagship venture built to bring motorcycle retail online — uniting flagship dealerships across five provinces, original 360° visual production, authentic engine audio capture, and credit-card-free installment purchasing.',
             points: [
-              '<strong>5-Province Flagship Dealer Network:</strong> Negotiated direct contracts with the largest motorcycle dealer in each of 5 provinces to enable online cash and cardless installment purchases.',
-              '<strong>In-House 360° Media &amp; Audio:</strong> Shot every motorcycle’s photography and promo video from scratch, producing interactive 360° views for flagship models and authentic engine/exhaust audio recordings.',
-              '<strong>22-Point Specs &amp; Niche SEO:</strong> Built standardized 22-attribute spec sheets via hands-on field testing; SEO strategy outranked major e-commerce leader <strong>Digikala</strong> within its niche category.',
-              '<strong>Benelli Group Recognition:</strong> Held direct meetings with the Chinese Benelli Group earning praise for product execution. Currently offline in preparation for a larger relaunch.'
+              '<strong>Five-Province Dealer Network:</strong> Signed direct agreements with the largest dealership in each of five provinces for online cash and cardless installment purchases.',
+              '<strong>In-House 360° Media &amp; Audio:</strong> Produced every photograph and promotional film from scratch, adding interactive 360° studies for flagship bikes and real exhaust audio recordings.',
+              '<strong>22-Point Specs &amp; Search Authority:</strong> Compiled standardized 22-attribute sheets via hands-on field tests; organic SEO strategy outranked <strong>Digikala</strong> in its niche.',
+              '<strong>Benelli Group Recognition:</strong> Held direct meetings with the Chinese Benelli Group earning praise for execution. Currently offline in preparation for a larger return.'
             ],
             tags: ['Venture Architecture', 'Product & Media', 'SEO Strategy', 'E-Commerce', 'Field Testing']
           },
@@ -1888,15 +1686,14 @@
             featured: false,
             category: 'ai',
             name: 'VerimGöz',
-            subtitle: 'Industrial VLM & Computer Vision Workforce Analytics (2025)',
-            badge: 'Production System',
-            badgeClass: 'cyan',
+            subtitle: 'Industrial VLM & Computer Vision Analytics · 2025',
+            status: 'Production',
             repoUrl: '',
-            lead: 'Processes live industrial camera feeds, segments factory floors into discrete workstation zones, and produces structured productivity scoring per worker.',
+            lead: 'Reads industrial camera streams, segments the floor into discrete workstations, and turns raw footage into structured productivity scoring per worker.',
             points: [
-              '<strong>Per-Desk Spatial Segmentation:</strong> Partitions multi-worker camera frames into isolated analysis regions for continuous tracking.',
-              '<strong>VLM &amp; Behavioral Scoring:</strong> Combines Vision-Language Models with classic vision to report active desk time, smoking detection, and break frequency/duration.',
-              '<strong>Low-Latency Stack:</strong> Engineered in Python with OpenCV, PyTorch, and ONNX Runtime for sustained real-world inference.'
+              '<strong>Per-Desk Spatial Segmentation:</strong> Isolates individual workstations for continuous multi-worker monitoring.',
+              '<strong>VLM &amp; Behavioral Metrics:</strong> Tracks active desk time, smoking detection, and break frequency/duration.',
+              '<strong>Real-World Vision Stack:</strong> Built in Python with OpenCV, PyTorch, and ONNX Runtime.'
             ],
             tags: ['Python', 'VLMs', 'OpenCV', 'PyTorch', 'ONNX Runtime', 'Computer Vision']
           },
@@ -1906,13 +1703,12 @@
             category: 'network',
             name: 'VsPbNm',
             subtitle: 'Zero-Downtime sing-box & VPN Control Plane',
-            badge: 'Production System',
-            badgeClass: 'cyan',
+            status: 'Production',
             repoUrl: '',
-            lead: 'Unified server control plane for VPN and sing-box operations featuring automated Hysteria2 bandwidth calibration and interruption-free client onboarding.',
+            lead: 'A unified server control plane combining automated Hysteria2 bandwidth calibration with interruption-free client onboarding.',
             points: [
-              '<strong>Automated Hysteria2 Calibration:</strong> Authenticated portal triggers a live speed test and applies bandwidth limits adjusted with calculated error margins.',
-              '<strong>Zero-Downtime Standby Pool:</strong> Assigns pre-provisioned idle accounts so existing users stay connected during onboarding, replenishing the pool on schedule.'
+              '<strong>Automated Hysteria2 Calibration:</strong> Authenticated portal runs live speed tests and applies limits adjusted with calculated error margins.',
+              '<strong>Zero-Downtime Standby Pool:</strong> Assigns pre-provisioned idle accounts so existing connections stay live during onboarding, replenishing on schedule.'
             ],
             tags: ['sing-box', 'Hysteria2', 'Network Engineering', 'REST API', 'Python']
           },
@@ -1921,14 +1717,13 @@
             featured: false,
             category: 'network',
             name: 'Fist-Bump',
-            subtitle: 'Hand-Gesture Local Network File & Screenshot Transfer',
-            badge: 'Open Source',
-            badgeClass: 'copper',
+            subtitle: 'Gesture-Driven LAN Screenshot & File Transfer',
+            status: 'Open Source',
             repoUrl: 'https://github.com/emirezio/fist-bump',
-            lead: 'Brings Huawei-style gesture sharing to standard webcams over LAN: close a fist on one computer to capture, open your hand on another to receive.',
+            lead: 'Inspired by Huawei’s gesture sharing: close a fist before one computer’s webcam to capture, and open your hand before another to receive across the local network.',
             points: [
-              '<strong>OpenCV + MediaPipe Vision Loop:</strong> Detects hand landmarks with a one-second open-hand hold trigger to prevent accidental captures.',
-              '<strong>UDP/TCP + Custom DORA Architecture:</strong> Uses UDP peer discovery and multithreaded TCP transfers in public v1; next-gen branches add encryption and full file payloads.'
+              '<strong>OpenCV + MediaPipe Landmarks:</strong> Uses a one-second open-hand hold threshold to distinguish deliberate triggers from stray gestures.',
+              '<strong>UDP/TCP &amp; Custom DORA:</strong> Pairs UDP discovery with threaded TCP transfer atop a custom DORA architecture; ongoing branches add encryption and full files.'
             ],
             tags: ['Python', 'OpenCV', 'MediaPipe', 'TCP / UDP', 'Custom DORA', 'Network Engineering']
           },
@@ -1937,102 +1732,91 @@
             featured: false,
             category: 'ai',
             name: 'AI News Intelligence Pipeline',
-            subtitle: 'Multi-Source Ingestion, Summarizer & Publisher',
-            badge: 'R&D · Case Study',
-            badgeClass: '',
+            subtitle: 'Automated Multi-Source Ingestion & Editorial Study',
+            status: 'R&D Study',
             repoUrl: '',
-            lead: 'Automated ingestion pipeline monitoring Telegram channels, X accounts, and news sites to summarize stories, escalate sensitive items for review, and publish routine updates.',
+            lead: 'Ingested Telegram channels, X feeds, and news sites to summarize articles, route sensitive stories for editorial review, and auto-publish routine updates.',
             points: [
-              '<strong>Pragmatic ROI Post-Mortem:</strong> Deliberately sunset after cost-benefit analysis — escalating X API pricing and brittle per-site DOM maintenance outweighed projected operational value.'
+              '<strong>Pragmatic Post-Mortem:</strong> Deliberately retired after cost-benefit review — X API fees and brittle per-site DOM maintenance outweighed operational value.'
             ],
             tags: ['Python', 'REST API', 'AI Pipeline', 'Automation']
           }
         ],
-        timeline: [
+        chronicle: [
           {
             year: '2026 — Present',
-            org: 'Karabük University · Karabük, Türkiye',
             title: 'B.Sc. in Software Engineering',
-            accent: 'copper',
-            desc: 'Pursuing formal software engineering foundations alongside active production work in robotics, computer vision, hardware, and network systems.'
+            org: 'Karabük University · Karabük, Türkiye',
+            desc: 'Formal undergraduate study in software engineering alongside active work in robotics, computer vision, hardware, and network systems.'
           },
           {
             year: '2025',
-            org: 'Freelance Engineering · Industrial Analytics',
             title: 'AI Vision & VLM Systems Developer',
-            accent: 'cyan',
-            desc: 'Architected and delivered VerimGöz, turning factory/office camera streams into objective workstation efficiency metrics and statistical reports.'
+            org: 'Freelance Commission · Industrial Analytics',
+            desc: 'Architected and delivered VerimGöz, turning camera feeds into statistical reports on office and workstation productivity.'
           },
           {
             year: '2022 — 2025',
-            org: 'Meshkat High School · Tabriz, Iran',
             title: 'Secondary Education',
-            accent: 'cyan',
-            desc: 'Completed high school while simultaneously founding Motolink Group, interning in industrial networking, and earning national/regional programming honors.'
+            org: 'Meshkat High School · Tabriz, Iran',
+            desc: 'Completed high school while simultaneously founding Motolink Group, interning in industrial networking, and earning regional programming honors.'
           },
           {
             year: '2022 — 2024',
-            org: 'Motolink Group (Motolinks.ir)',
             title: 'Founder & Systems Developer',
-            accent: 'copper',
-            desc: 'Built a 5-province motorcycle marketplace with cardless installments, original 360° visual/audio production, niche SEO outranking Digikala, and direct Benelli Group meetings.'
+            org: 'Motolink Group (Motolinks.ir)',
+            desc: 'Led a five-province motorcycle marketplace with cardless installments, original 360° photography and exhaust audio, niche SEO outranking Digikala, and direct Benelli Group meetings.'
           },
           {
             year: '2022 — 2023',
-            org: 'Rizkaran Co. · Tabriz, Iran',
             title: 'Industrial Network Infrastructure Intern',
-            accent: 'cyan',
-            desc: 'Hands-on field planning, deployment, cabling, and maintenance of enterprise network infrastructure across industrial manufacturing facilities.'
+            org: 'Rizkaran Co. · Tabriz, Iran',
+            desc: 'Planned, cabled, deployed, and maintained enterprise network infrastructure across industrial manufacturing facilities.'
           },
           {
             year: '2018 — 2020',
+            title: 'Two-Time First-Place Robotics Champion',
             org: 'Tehran University & Provincial Competitions',
-            title: '2× First-Place Robotics Champion',
-            accent: 'copper',
-            desc: 'Won 1st Place at the 5th National Student RobotiCup Championship (Tehran University, 2018/2019) and 1st Place at the 2020 Provincial Functional Robotics Championship.'
+            desc: 'First Place at the 5th National Student RobotiCup Championship (Tehran University, 2018/2019) and First Place at the 2020 Provincial Functional Robotics Championship.'
           }
         ],
-        skills: [
+        disciplines: [
           {
-            code: '01',
-            title: 'Software, AI & Computer Vision',
-            accent: 'cyan',
-            desc: 'Production Python engineering, Vision-Language Models, C++ inference pipelines, and REST APIs.',
+            roman: 'I',
+            title: 'Sight — AI & Computer Vision',
+            desc: 'Production Python pipelines, Vision-Language Models, C++ inference, and RESTful system architecture.',
             tags: ['Python', 'C++', 'VLMs', 'PyTorch', 'ONNX Runtime', 'OpenCV', 'MediaPipe', 'REST API']
           },
           {
-            code: '02',
-            title: 'Robotics & Embedded Systems',
-            accent: 'copper',
+            roman: 'II',
+            title: 'Motion — Robotics & Embedded',
             desc: 'Active ROS robotics development, real-time C++ RTOS firmware, microcontrollers, and mechanical CAD.',
             tags: ['ROS', 'RTOS (C++)', 'Arduino', 'Custom DORA', 'SolidWorks', 'FreeCAD']
           },
           {
-            code: '03',
-            title: 'Hardware, PCB & Workshop',
-            accent: 'copper',
-            desc: 'KiCad schematic capture and PCB layout, power/circuit calculations, soldering, and component-level repair.',
+            roman: 'III',
+            title: 'Copper — PCB & Hardware',
+            desc: 'KiCad schematics and printed circuit board layout, circuit calculations, soldering, spot welding, and bench repair.',
             tags: ['KiCad', 'PCB Layout', 'Schematics', 'Soldering & Spot Welding', 'Cabling & Repair']
           },
           {
-            code: '04',
-            title: 'Networking & Infrastructure',
-            accent: 'cyan',
-            desc: 'Capable of independently architecting, deploying, and bringing up an entire company’s network solo.',
+            roman: 'IV',
+            title: 'Distance — Networking & Ops',
+            desc: 'Independent design, deployment, and bring-up of full enterprise network infrastructure.',
             tags: ['Enterprise LAN', 'sing-box', 'Hysteria2', 'TCP / UDP', 'VPN & Routing', 'SEO Strategy']
           }
         ],
-        certs: [
-          { year: '2018 / 2019', badge: '1st Place', title: '5th National Student RobotiCup Championship', org: 'Tehran University — Official Certificate No. 5689' },
-          { year: '2020', badge: '1st Place', title: 'Provincial Functional Robotics Championship', org: 'Functional Electro-Mechanical Robotics Category' },
-          { year: '2022', badge: '3rd Place', title: '8th Kharazmi Youth Festival — Programming', org: 'Education Department, Tabriz Region 4 (Ref. 1804/23503/906)' },
-          { year: '2022', badge: '100 / 100', title: 'Python Programming Course (40 Hours)', org: 'ACECR — East Azerbaijan Branch (Serial 1401/107275)' }
+        honors: [
+          { year: '2018 / 2019', rank: '1st Place', title: '5th National Student RobotiCup Championship', org: 'Tehran University · Certificate No. 5689' },
+          { year: '2020', rank: '1st Place', title: 'Provincial Functional Robotics Championship', org: 'Functional Electro-Mechanical Robotics' },
+          { year: '2022', rank: '3rd Place', title: '8th Kharazmi Youth Festival — Programming', org: 'Tabriz Region 4 Education Dept. · Ref. 1804/23503/906' },
+          { year: '2022', rank: '100 / 100', title: 'Python Programming Certificate (40 Hours)', org: 'ACECR East Azerbaijan Branch · Serial 1401/107275' }
         ],
         languages: [
           { name: 'Azerbaijani Turkish', desc: 'Native (Tabriz / Baku)' },
           { name: 'Turkish (Istanbul)', desc: 'Native / Fluent' },
           { name: 'Persian (Farsi)', desc: 'Fluent' },
-          { name: 'English', desc: 'Technical Reading & Listening Proficient' }
+          { name: 'English', desc: 'Technical Reading & Listening' }
         ],
         references: [
           { name: 'Dr. Shokraneh', role: 'Ph.D. Faculty Member — Tabriz University' },
@@ -2041,68 +1825,64 @@
       },
 
       tr: {
-        navProjects: 'Sistemler',
-        navExperience: 'Deneyim',
-        navCapabilities: 'Yetkinlikler',
+        navWorks: 'Eserler',
+        navChronicle: 'Zaman Dizini',
+        navDisciplines: 'Disiplinler',
         navCredentials: 'Belgeler',
-        themeToLight: 'Açık',
-        themeToDark: 'Koyu',
-        certsBtn: 'Belgeler (PDF)',
-        printLabel: 'A4 PDF İndir',
-        telemetry: 'Karabük, Türkiye · Yazılım Mühendisliği · 2007 Doğumlu, Tahran',
-        role: 'Robotik, Bilgisayarlı Görü, Gömülü ve Ağ Sistemleri Mühendisi',
-        statement: `İki kez robotik şampiyonu olmuş, girişimci bakış açısına sahip sistem mühendisi. <strong>Bakır yollar ve gerçek zamanlı gömülü yazılımdan</strong> başlayıp <strong>endüstriyel bilgisayarlı görü (VLM/ONNX), özel yerel ağ protokolleri ve kesintisiz ağ altyapılarına</strong> kadar uçtan uca üretim yapar. Odak noktası sahada çalışan sistemler ve ölçülebilir mühendislik çıktısıdır.`,
+        themeToLight: 'Parşömen',
+        themeToDark: 'Gece',
+        certsBtn: 'Dosya (PDF)',
+        printLabel: 'A4 Çıktı',
+        eyebrow: 'Karabük, Türkiye · 2007 Doğumlu, Tahran',
+        role: 'Robotik, Bilgisayarlı Görü, Gömülü ve Ağ Sistemleri',
+        epigraph: '“Aynı sinyalin izini iki kez sürmek — önce kodda, sonra kartın üzerindeki bakır yolda.”',
+        summary: 'Karabük Üniversitesi’nde Yazılım Mühendisliği öğrencisi ve iki kez robotik şampiyonu. Endüstriyel bilgisayarlı görü (VLM ve ONNX Runtime), gerçek zamanlı C++/RTOS ve ROS kontrolü, KiCad PCB tasarımı ve kurumsal ağ altyapıları üzerine çalışıyor.',
         location: 'Karabük, Türkiye',
         copyBtn: 'Kopyala',
-        copiedToast: 'E-posta panoya kopyalandı',
-        photoStudio: 'Stüdyo',
+        copiedToast: 'E-posta adresi kopyalandı',
+        photoStudio: 'Portre',
         photoField: 'Saha',
-        photoCaptionStudio: 'EG // STÜDYO PORTRE',
-        photoCaptionField: 'EG // MOTOLINK SAHA',
-        secProjectsTitle: 'Girişimler ve Mühendislik Sistemleri',
-        secProjectsSub: '5 Gerçek Proje',
-        secTimelineTitle: 'Deneyim ve Eğitim',
-        secTimelineSub: '2018 — Günümüz',
-        secSkillsTitle: 'Teknik Yetkinlikler',
-        secSkillsSub: 'Yapay Zeka · Robotik · PCB · Ağ',
-        secCredTitle: 'Doğrulanmış Başarılar, Diller ve Referanslar',
-        secCredSub: 'Resmî Belgeler',
+        photoCaptionStudio: 'Chiaroscuro Portre · 2026',
+        photoCaptionField: 'Motolink Saha Arşivi',
+        secWorksTitle: 'Girişimler ve Mühendislik Eserleri',
+        secChronicleTitle: 'Deneyim ve Eğitim',
+        secDiscTitle: 'Zanaat ve Disiplinler',
+        secCredTitle: 'Başarılar, Diller ve Referanslar',
         langTitle: 'Diller',
         refTitle: 'Referanslar',
-        refNote: 'Doğrudan iletişim bilgileri talep üzerine veya resmî tercümeli belge dosyası PDF’inde sunulmaktadır.',
-        certCtaText: '<strong>Resmî Tercümeli Belgeler:</strong> RobotiCup, Harezmi, ACECR Python (100/100) ve teknik eğitim belgelerinin noter/adalet onaylı İngilizce ve Türkçe tercümeleri.',
-        certCtaBtn: 'Resmî PDF’i Aç',
-        footerNote: 'İlgili sistemleri vurgulamak için yetenek etiketlerine tıkla · A4 PDF çıktısına hazır',
+        refNote: 'Doğrudan iletişim bilgileri talep üzerine veya adalet bakanlığı onaylı tercüme dosyası PDF’inde yer almaktadır.',
+        dossierText: '<strong>Resmî Tercümeli Dosya:</strong> RobotiCup, Harezmi, ACECR Python (100/100) ve teknik eğitim belgelerinin adalet onaylı İngilizce ve Türkçe tercümeleri.',
+        dossierBtn: 'Resmî Dosyayı Aç (PDF)',
+        footerNote: 'İlgili eserleri vurgulamak için herhangi bir disipline tıklayın · A4 baskıya hazır',
         clearTag: 'Temizle',
         tagPrefix: 'Filtre:',
         metrics: [
-          { value: '2× 1.’lik', label: 'Robotik Şampiyonluğu', sub: 'Tahran Üni. RobotiCup & İl Birinciliği', accent: 'copper' },
-          { value: '5 İl', label: 'Motolink Bayi Ağı', sub: 'Doğrudan sözleşme · Kartsız taksit', accent: 'cyan' },
-          { value: 'Donanım → AI', label: 'Uçtan Uca Mühendislik', sub: 'KiCad · RTOS/ROS · VLM · Kurumsal Ağ', accent: 'copper' },
-          { value: '4 Dil', label: 'Çok Bölgeli İletişim', sub: 'AZ / TR · Farsça · Teknik İngilizce', accent: 'cyan' }
+          { value: '2× 1.’lik', label: 'Robotik Şampiyonu', sub: 'Tahran Üni. RobotiCup & İl Birinciliği' },
+          { value: '5 İl', label: 'Motolink Bayi Ağı', sub: 'Lider bayiler · Kartsız taksit' },
+          { value: 'Kod & Bakır', label: 'Uçtan Uca Zanaat', sub: 'KiCad · RTOS/ROS · VLM · Ağ' },
+          { value: '4 Dil', label: 'Çok Bölgeli Akıcılık', sub: 'AZ / TR · Farsça · Teknik EN' }
         ],
         categories: [
           { id: 'all', label: 'Tümü' },
           { id: 'venture', label: 'Girişim' },
-          { id: 'ai', label: 'Yapay Zeka & Görüntü' },
+          { id: 'ai', label: 'Yapay Zeka & Görü' },
           { id: 'network', label: 'Ağ & Sistem' }
         ],
-        projects: [
+        works: [
           {
             id: 'motolink',
             featured: true,
             category: 'venture',
             name: 'Motolink Grubu',
-            subtitle: 'Online Motosiklet Pazaryeri ve Kredi Kartsız Taksit Platformu (2022 — 2024)',
-            badge: 'Askıda · Büyük Geri Dönüş Planlanıyor',
-            badgeClass: 'copper',
+            subtitle: 'Online Motosiklet Pazaryeri ve Kredi Kartsız Taksit Platformu · 2022–2024',
+            status: 'Büyük Dönüş Hazırlığında',
             repoUrl: '',
-            lead: 'Motosiklet perakendesini dijitalleştirmek için kurulan amiral gemisi girişim: 5 ilde lider bayi ağı, sıfırdan 360° medya prodüksiyonu, özgün saha testleri ve kredi kartsız taksitli satın alma.',
+            lead: 'Motosiklet perakendesini dijitalleştirmek üzere kurulan amiral gemisi girişim: beş ilde lider bayi ağı, sıfırdan 360° görsel prodüksiyon, gerçek motor/egzoz ses kayıtları ve kredi kartsız taksit modeli.',
             points: [
-              '<strong>5 İlde Lider Bayi Ağı:</strong> Her ilin en büyük bayisiyle doğrudan sözleşme imzalanarak online nakit ve kredi kartsız taksitli satış altyapısı kuruldu.',
-              '<strong>Sıfırdan 360° Görsel ve Ses Prodüksiyonu:</strong> Her motosikletin fotoğrafı ve tanıtım videosu sıfırdan çekildi; üst düzey modellere 360° görünüm ve gerçek motor/egzoz ses kaydı eklendi.',
-              '<strong>22 Maddelik Teknik Veri ve SEO:</strong> Eksik veriler saha testleriyle üretildi; geliştirilen SEO stratejisi niş kategoride <strong>Digikala</strong>’nın önüne geçti.',
-              '<strong>Benelli Grubu Takdiri:</strong> Çinli Benelli Grubu ile doğrudan yapılan görüşmelerde platform övgü aldı. Şu an çok daha büyük bir geri dönüş için yayından kaldırıldı.'
+              '<strong>Beş İlde Lider Bayi Ağı:</strong> Her ilin en büyük bayisiyle doğrudan sözleşme imzalanarak online nakit ve kredi kartsız taksitli satış altyapısı kuruldu.',
+              '<strong>Sıfırdan 360° Medya ve Ses:</strong> Tüm fotoğraf ve tanıtım filmleri Motolink tarafından çekildi; üst modeller için 360° inceleme ve gerçek egzoz ses kayıtları eklendi.',
+              '<strong>22 Maddelik Veri ve Arama Otoritesi:</strong> Eksik veriler saha testleriyle üretildi; organik SEO stratejisi niş pazarda <strong>Digikala</strong>’nın önüne geçti.',
+              '<strong>Benelli Grubu Takdiri:</strong> Çinli Benelli Grubu ile doğrudan yapılan görüşmelerde övgü aldı. Şimdi çok daha büyük bir dönüş için hazırlık aşamasında.'
             ],
             tags: ['Venture Architecture', 'Product & Media', 'SEO Strategy', 'E-Commerce', 'Field Testing']
           },
@@ -2111,15 +1891,14 @@
             featured: false,
             category: 'ai',
             name: 'VerimGöz',
-            subtitle: 'Endüstriyel VLM ve Bilgisayarlı Görü Verimlilik Sistemi (2025)',
-            badge: 'Üretim Sistemi',
-            badgeClass: 'cyan',
+            subtitle: 'Endüstriyel VLM ve Bilgisayarlı Görü Analitiği · 2025',
+            status: 'Üretimde',
             repoUrl: '',
-            lead: 'Canlı endüstriyel kamera akışlarını analiz ederek çalışma alanını masa bazlı bölgelere bölen ve her çalışan için yapılandırılmış verimlilik raporu üreten sistem.',
+            lead: 'Endüstriyel kamera akışlarını okuyarak alanı masa bazlı bölgelere bölen ve ham görüntüyü çalışan bazlı verimlilik raporlarına dönüştüren sistem.',
             points: [
-              '<strong>Masa Bazlı Alan Parçalama:</strong> Çoklu çalışan karelerini istasyon bazlı izole analiz bölgelerine ayırarak sürekli takip sağlar.',
-              '<strong>VLM ve Davranış Skorlaması:</strong> Görsel dil modellerini klasik görüntü işlemeyle birleştirerek aktif çalışma, sigara tespiti ve mola sürelerini raporlar.',
-              '<strong>Düşük Gecikmeli Hat:</strong> Python, OpenCV, PyTorch ve ONNX Runtime ile gerçek saha çıkarımı için geliştirildi.'
+              '<strong>Masa Bazlı Alan Parçalama:</strong> Sürekli çoklu çalışan takibi için her istasyonu izole analiz bölgelerine ayırır.',
+              '<strong>VLM ve Davranış Ölçümleri:</strong> Aktif çalışma süresi, sigara tespiti ve mola aralıklarını raporlar.',
+              '<strong>Gerçek Saha Hattı:</strong> Python, OpenCV, PyTorch ve ONNX Runtime ile geliştirildi.'
             ],
             tags: ['Python', 'VLMs', 'OpenCV', 'PyTorch', 'ONNX Runtime', 'Computer Vision']
           },
@@ -2128,14 +1907,13 @@
             featured: false,
             category: 'network',
             name: 'VsPbNm',
-            subtitle: 'Kesintisiz sing-box ve VPN Yönetim Düzlemi',
-            badge: 'Üretim Sistemi',
-            badgeClass: 'cyan',
+            subtitle: 'Kesintisiz sing-box ve VPN Kontrol Düzlemi',
+            status: 'Üretimde',
             repoUrl: '',
-            lead: 'VPN ve sing-box yönetimini birleştirerek otomatik Hysteria2 bant genişliği kalibrasyonu ve kesintisiz kullanıcı ataması sağlayan sunucu kontrol platformu.',
+            lead: 'Otomatik Hysteria2 bant genişliği kalibrasyonunu kesintisiz istemci atamasıyla birleştiren sunucu yönetim düzlemi.',
             points: [
-              '<strong>Otomatik Hysteria2 Kalibrasyonu:</strong> Kullanıcılar panelde hız testi başlatır; sistem hata payını hesaplayarak en uygun bant genişliği limitini otomatik tanımlar.',
-              '<strong>Kesintisiz Bekleme Havuzu:</strong> Yeni kullanıcı eklerken mevcut bağlantıları koparmamak için önceden tanımlı boş hesapları atar ve havuzu zamanlanmış olarak yeniler.'
+              '<strong>Otomatik Hysteria2 Kalibrasyonu:</strong> Kullanıcı paneli hız testi başlatır ve hata payını hesaplayarak optimum bant genişliğini otomatik tanımlar.',
+              '<strong>Kesintisiz Bekleme Havuzu:</strong> Mevcut kullanıcıları koparmadan önceden hazır boş hesapları atar ve havuzu zamanlanmış olarak yeniler.'
             ],
             tags: ['sing-box', 'Hysteria2', 'Network Engineering', 'REST API', 'Python']
           },
@@ -2144,14 +1922,13 @@
             featured: false,
             category: 'network',
             name: 'Fist-Bump',
-            subtitle: 'El Hareketiyle Yerel Ağ Üzerinden Dosya ve Ekran Görüntüsü Aktarımı',
-            badge: 'Açık Kaynak',
-            badgeClass: 'copper',
+            subtitle: 'El Hareketiyle Yerel Ağ Ekran Görüntüsü ve Dosya Aktarımı',
+            status: 'Açık Kaynak',
             repoUrl: 'https://github.com/emirezio/fist-bump',
-            lead: 'Huawei tarzı el hareketiyle paylaşımı standart web kameralarına taşır: bir bilgisayarda elini kapatıp yakala, diğerinde açıp al.',
+            lead: 'Huawei tarzı paylaşımı standart web kameralarına taşır: bir bilgisayarın kamerasına yumruk yapıp yakala, diğerinde elini açıp al.',
             points: [
-              '<strong>OpenCV + MediaPipe Algılama:</strong> Yanlış tetiklemeyi önlemek için 1 saniyelik açık el bekleme eşiğiyle el işaret noktalarını izler.',
-              '<strong>UDP/TCP ve Özel DORA Mimarisi:</strong> İlk açık sürümde UDP keşif ve çok iş parçacıklı TCP aktarımı kullanır; yeni dallarda şifreleme ve tam dosya aktarımı geliştiriliyor.'
+              '<strong>OpenCV + MediaPipe İşaret Noktaları:</strong> İstenmeyen tetiklemeyi önlemek için 1 saniyelik açık el bekleme eşiği kullanır.',
+              '<strong>UDP/TCP ve Özel DORA:</strong> Özel DORA veri akışı üzerinde UDP keşif ve çok iş parçacıklı TCP aktarımı kullanır; yeni dallarda şifreleme geliştiriliyor.'
             ],
             tags: ['Python', 'OpenCV', 'MediaPipe', 'TCP / UDP', 'Custom DORA', 'Network Engineering']
           },
@@ -2160,102 +1937,91 @@
             featured: false,
             category: 'ai',
             name: 'Yapay Zeka Haber Yorumlama Hattı',
-            subtitle: 'Çok Kaynaklı Otomatik Haber Takip, Özetleme ve Yayınlama',
-            badge: 'Ar-Ge · Vaka Analizi',
-            badgeClass: '',
+            subtitle: 'Çok Kaynaklı Otomatik İzleme ve Editöryal Çalışma',
+            status: 'Ar-Ge Çalışması',
             repoUrl: '',
-            lead: 'Telegram kanalları, X hesapları ve haber sitelerini izleyip özetleyen, hassas içerikleri admine danışıp rutin haberleri yayınlayan otomasyon hattı.',
+            lead: 'Telegram kanalları, X hesapları ve haber sitelerinden gelen içerikleri özetleyen, hassas konuları editöre iletip rutin haberleri yayınlayan hat.',
             points: [
-              '<strong>Gerçekçi ROI Analizi:</strong> Yükselen X API maliyetleri ve site bazlı kırılgan DOM bakımı nedeniyle getirisi yetersiz görülerek bilinçli şekilde sonlandırıldı.'
+              '<strong>Gerçekçi Maliyet Değerlendirmesi:</strong> X API ücretleri ve kırılgan DOM bakım yükü getiriyi aştığı için bilinçli olarak sonlandırıldı.'
             ],
             tags: ['Python', 'REST API', 'AI Pipeline', 'Automation']
           }
         ],
-        timeline: [
+        chronicle: [
           {
             year: '2026 — Günümüz',
-            org: 'Karabük Üniversitesi · Karabük, Türkiye',
             title: 'Yazılım Mühendisliği Lisans',
-            accent: 'copper',
-            desc: 'Robotik, bilgisayarlı görü, donanım ve ağ sistemlerindeki aktif üretim çalışmalarıyla birlikte akademik mühendislik temeli.'
+            org: 'Karabük Üniversitesi · Karabük, Türkiye',
+            desc: 'Robotik, bilgisayarlı görü, donanım ve ağ sistemlerindeki aktif üretimle birlikte akademik yazılım mühendisliği eğitimi.'
           },
           {
             year: '2025',
-            org: 'Serbest Mühendislik · Endüstriyel Analitik',
-            title: 'Yapay Zeka (VLM) & Görüntü İşleme Geliştiricisi',
-            accent: 'cyan',
-            desc: 'Fabrika ve ofis kamera akışlarını nesnel verimlilik metriklerine ve istatistiksel raporlara dönüştüren VerimGöz sistemini tasarladı.'
+            title: 'Yapay Zeka (VLM) ve Görüntü İşleme Geliştiricisi',
+            org: 'Serbest Proje · Endüstriyel Analitik',
+            desc: 'Kamera görüntülerinden ofis ve iş istasyonu verimliliğine dair istatistiksel raporlar üreten VerimGöz sistemini geliştirdi.'
           },
           {
             year: '2022 — 2025',
-            org: 'Meshkat Lisesi · Tebriz, İran',
             title: 'Lise Eğitimi',
-            accent: 'cyan',
-            desc: 'Lise sürecini Motolink Grubu girişimi, endüstriyel ağ stajı ve ulusal/bölgesel programlama dereceleriyle paralel yürüttü.'
+            org: 'Meshkat Lisesi · Tebriz, İran',
+            desc: 'Lise eğitimini Motolink Grubu girişimi, endüstriyel ağ stajı ve bölgesel programlama dereceleriyle birlikte tamamladı.'
           },
           {
             year: '2022 — 2024',
-            org: 'Motolink Grubu (Motolinks.ir)',
             title: 'Kurucu ve Sistem Geliştirici',
-            accent: 'copper',
-            desc: '5 ilde kredi kartsız taksitli motosiklet pazaryeri, özgün 360° görsel/ses prodüksiyonu, Digikala’yı geçen niş SEO ve Benelli Grubu görüşmeleri.'
+            org: 'Motolink Grubu (Motolinks.ir)',
+            desc: 'Beş ilde kartsız taksitli motosiklet pazaryeri, özgün 360° fotoğraf ve egzoz ses kaydı, Digikala’yı geçen niş SEO ve Benelli Grubu görüşmeleri.'
           },
           {
             year: '2022 — 2023',
-            org: 'Rizkaran Co. · Tebriz, İran',
             title: 'Endüstriyel Ağ Altyapısı Stajyeri',
-            accent: 'cyan',
-            desc: 'Endüstriyel üretim tesislerinde kurumsal ağ altyapılarının sahada planlanması, kablolaması, kurulumu ve yönetimi süreçlerinde aktif görev aldı.'
+            org: 'Rizkaran Co. · Tebriz, İran',
+            desc: 'Endüstriyel üretim tesislerinde kurumsal ağ altyapısının planlanması, kablolanması, kurulumu ve yönetimi süreçlerinde sahada çalıştı.'
           },
           {
             year: '2018 — 2020',
-            org: 'Tahran Üniversitesi & İl Yarışmaları',
-            title: '2× Robotik Birincilik Şampiyonluğu',
-            accent: 'copper',
+            title: 'İki Kez Robotik Birincilik Şampiyonluğu',
+            org: 'Tahran Üniversitesi ve İl Yarışmaları',
             desc: 'Tahran Üniversitesi 5. Ulusal Öğrenci RobotiCup Şampiyonası 1.’liği (2018/2019) ve 2020 İl İşlevsel Robot Şampiyonası 1.’liği.'
           }
         ],
-        skills: [
+        disciplines: [
           {
-            code: '01',
-            title: 'Yazılım, Yapay Zeka ve Görüntü İşleme',
-            accent: 'cyan',
-            desc: 'Üretim seviyesi Python geliştirme, Görsel Dil Modelleri (VLM), C++ çıkarım hatları ve REST API mimarisi.',
+            roman: 'I',
+            title: 'Görme — Yapay Zeka ve Bilgisayarlı Görü',
+            desc: 'Üretim seviyesi Python hatları, görsel dil modelleri (VLM), C++ çıkarım ve REST API mimarisi.',
             tags: ['Python', 'C++', 'VLMs', 'PyTorch', 'ONNX Runtime', 'OpenCV', 'MediaPipe', 'REST API']
           },
           {
-            code: '02',
-            title: 'Robotik ve Gömülü Sistemler',
-            accent: 'copper',
+            roman: 'II',
+            title: 'Hareket — Robotik ve Gömülü',
             desc: 'Aktif ROS robotik geliştirme, gerçek zamanlı C++ RTOS yazılımı, mikrodenetleyiciler ve mekanik CAD.',
             tags: ['ROS', 'RTOS (C++)', 'Arduino', 'Custom DORA', 'SolidWorks', 'FreeCAD']
           },
           {
-            code: '03',
-            title: 'Donanım, PCB ve Atölye',
-            accent: 'copper',
-            desc: 'KiCad şema çizimi ve PCB yerleşimi, devre hesaplamaları, lehimleme, punto kaynak ve kart seviyesinde onarım.',
+            roman: 'III',
+            title: 'Bakır — PCB ve Donanım',
+            desc: 'KiCad şema çizimi ve baskı devre kartı yerleşimi, devre hesabı, lehimleme, punto kaynak ve kart onarımı.',
             tags: ['KiCad', 'PCB Layout', 'Schematics', 'Soldering & Spot Welding', 'Cabling & Repair']
           },
           {
-            code: '04',
-            title: 'Ağ Mühendisliği ve Altyapı',
-            accent: 'cyan',
-            desc: 'Tek başına tüm bir şirketin ağ altyapısını sıfırdan tasarlayıp kurup ayağa kaldırabilme yetkinliği.',
+            roman: 'IV',
+            title: 'Mesafe — Ağ Mühendisliği',
+            desc: 'Tek başına tüm bir şirketin ağ altyapısını sıfırdan tasarlama, kurma ve ayağa kaldırma yetkinliği.',
             tags: ['Enterprise LAN', 'sing-box', 'Hysteria2', 'TCP / UDP', 'VPN & Routing', 'SEO Strategy']
           }
         ],
-        certs: [
-          { year: '2018 / 2019', badge: '1.’lik', title: '5. Ulusal Öğrenci RobotiCup Şampiyonası', org: 'Tahran Üniversitesi — Resmî Belge No. 5689' },
-          { year: '2020', badge: '1.’lik', title: 'İl İşlevsel Robot Şampiyonası', org: 'İşlevsel Elektro-Mekanik Robot Kategorisi' },
-          { year: '2022', badge: '3.’lük', title: '8. Harezmi Gençlik Festivali — Programlama', org: 'Tebriz 4. Bölge Eğitim Müdürlüğü (Ref. 1804/23503/906)' },
-          { year: '2022', badge: '100 / 100', title: 'Python Programlama Sertifikası (40 Saat)', org: 'ACECR — Doğu Azerbaycan Şubesi (Seri 1401/107275)' }
+        honors: [
+          { year: '2018 / 2019', rank: '1.’lik', title: '5. Ulusal Öğrenci RobotiCup Şampiyonası', org: 'Tahran Üniversitesi · Belge No. 5689' },
+          { year: '2020', rank: '1.’lik', title: 'İl İşlevsel Robot Şampiyonası', org: 'İşlevsel Elektro-Mekanik Robot Kategorisi' },
+          { year: '2022', rank: '3.’lük', title: '8. Harezmi Gençlik Festivali — Programlama', org: 'Tebriz 4. Bölge Eğitim Müd. · Ref. 1804/23503/906' },
+          { year: '2022', rank: '100 / 100', title: 'Python Programlama Sertifikası (40 Saat)', org: 'ACECR Doğu Azerbaycan Şubesi · Seri 1401/107275' }
         ],
         languages: [
           { name: 'Azerbaycan Türkçesi', desc: 'Anadil (Tebriz / Bakü)' },
           { name: 'Türkçe (İstanbul)', desc: 'Anadil / İleri Seviye' },
-          { name: 'Farsça', desc: 'Akıcı / İleri Seviye' },
-          { name: 'İngilizce', desc: 'Teknik Okuma & Dinleme: İleri' }
+          { name: 'Farsça', desc: 'Akıcı' },
+          { name: 'İngilizce', desc: 'Teknik Okuma ve Dinleme' }
         ],
         references: [
           { name: 'Dr. Shokraneh', role: 'Doktora Öğretim Üyesi — Tebriz Üniversitesi' },
@@ -2273,8 +2039,8 @@
     };
 
     try {
-      const savedLang = localStorage.getItem('eg_v3_lang');
-      const savedTheme = localStorage.getItem('eg_v3_theme');
+      const savedLang = localStorage.getItem('eg_classic_lang');
+      const savedTheme = localStorage.getItem('eg_classic_theme');
       if (savedLang === 'en' || savedLang === 'tr') state.lang = savedLang;
       if (savedTheme === 'dark' || savedTheme === 'light') state.theme = savedTheme;
     } catch (_) {}
@@ -2333,50 +2099,46 @@
       document.getElementById('certs-btn-label').textContent = d.certsBtn;
       document.getElementById('print-label').textContent = d.printLabel;
 
-      document.getElementById('nav-projects').textContent = d.navProjects;
-      document.getElementById('nav-experience').textContent = d.navExperience;
-      document.getElementById('nav-capabilities').textContent = d.navCapabilities;
+      document.getElementById('nav-works').textContent = d.navWorks;
+      document.getElementById('nav-chronicle').textContent = d.navChronicle;
+      document.getElementById('nav-disciplines').textContent = d.navDisciplines;
       document.getElementById('nav-credentials').textContent = d.navCredentials;
 
-      document.getElementById('ui-telemetry').textContent = d.telemetry;
+      document.getElementById('ui-eyebrow').textContent = d.eyebrow;
       document.getElementById('ui-role').textContent = d.role;
-      document.getElementById('ui-statement').innerHTML = d.statement;
+      document.getElementById('ui-epigraph').textContent = d.epigraph;
+      document.getElementById('ui-summary').innerHTML = d.summary;
       document.getElementById('ui-location').textContent = d.location;
       document.getElementById('btn-copy-email').textContent = d.copyBtn;
       document.getElementById('btn-photo-studio').textContent = d.photoStudio;
       document.getElementById('btn-photo-field').textContent = d.photoField;
       syncPhoto();
 
-      document.getElementById('sec-projects-title').textContent = d.secProjectsTitle;
-      document.getElementById('sec-projects-sub').textContent = d.secProjectsSub;
-      document.getElementById('sec-timeline-title').textContent = d.secTimelineTitle;
-      document.getElementById('sec-timeline-sub').textContent = d.secTimelineSub;
-      document.getElementById('sec-skills-title').textContent = d.secSkillsTitle;
-      document.getElementById('sec-skills-sub').textContent = d.secSkillsSub;
+      document.getElementById('sec-works-title').textContent = d.secWorksTitle;
+      document.getElementById('sec-chronicle-title').textContent = d.secChronicleTitle;
+      document.getElementById('sec-disc-title').textContent = d.secDiscTitle;
       document.getElementById('sec-cred-title').textContent = d.secCredTitle;
-      document.getElementById('sec-cred-sub').textContent = d.secCredSub;
       document.getElementById('ui-lang-title').textContent = d.langTitle;
       document.getElementById('ui-ref-title').textContent = d.refTitle;
-      document.getElementById('cert-cta-text').innerHTML = d.certCtaText;
-      document.getElementById('cert-cta-btn').textContent = d.certCtaBtn;
+      document.getElementById('dossier-text').innerHTML = d.dossierText;
+      document.getElementById('dossier-btn').textContent = d.dossierBtn;
       document.getElementById('ui-footer-note').textContent = d.footerNote;
       document.getElementById('btn-clear-tag').textContent = d.clearTag;
 
-      // Telemetry Metrics
-      document.getElementById('telemetry-strip').innerHTML = d.metrics.map(m => `
-        <div class="metric-box ${m.accent === 'cyan' ? 'cyan' : ''}">
-          <span class="metric-label">${esc(m.label)}</span>
+      // Metrics
+      document.getElementById('metrics-bar').innerHTML = d.metrics.map(m => `
+        <div class="metric-cell">
           <span class="metric-value">${esc(m.value)}</span>
+          <span class="metric-label">${esc(m.label)}</span>
           <span class="metric-sub">${esc(m.sub)}</span>
         </div>
       `).join('');
 
-      // Category Filters
+      // Filters
       document.getElementById('category-filters').innerHTML = d.categories.map(c => `
         <button type="button" class="filter-pill ${state.category === c.id ? 'active' : ''}" data-cat="${esc(c.id)}">${esc(c.label)}</button>
       `).join('');
 
-      // Tag Filter Banner
       const banner = document.getElementById('active-tag-banner');
       if (state.activeTag) {
         banner.classList.add('visible');
@@ -2385,74 +2147,71 @@
         banner.classList.remove('visible');
       }
 
-      // Projects
-      document.getElementById('projects-container').innerHTML = d.projects.map(p => {
-        const classes = ['proj-card'];
-        if (p.featured) classes.push('featured');
-        if (state.category !== 'all' && p.category !== state.category) classes.push('hidden-by-filter');
-        if (state.activeTag) classes.push(tagMatches(p.tags, state.activeTag) ? 'highlighted' : 'dimmed');
-        const repoBadge = p.repoUrl
-          ? `<a class="proj-ext-link" href="${esc(p.repoUrl)}" target="_blank" rel="noopener noreferrer">GitHub ↗</a>`
-          : '';
+      // Works
+      document.getElementById('works-container').innerHTML = d.works.map(w => {
+        const classes = ['folio-card'];
+        if (w.featured) classes.push('featured');
+        if (state.category !== 'all' && w.category !== state.category) classes.push('hidden-by-filter');
+        if (state.activeTag) classes.push(tagMatches(w.tags, state.activeTag) ? 'highlighted' : 'dimmed');
+        const link = w.repoUrl ? `<a class="folio-link" href="${esc(w.repoUrl)}" target="_blank" rel="noopener noreferrer">github ↗</a>` : '';
         return `
           <article class="${classes.join(' ')}">
-            <div class="proj-head">
+            <div class="folio-head">
               <div>
-                <div class="proj-title-wrap">
-                  <h3 class="proj-name">${esc(p.name)}</h3>
-                  ${repoBadge}
+                <div class="folio-title-row">
+                  <h3 class="folio-name">${esc(w.name)}</h3>
+                  ${link}
                 </div>
-                <p class="proj-sub">${esc(p.subtitle)}</p>
+                <p class="folio-sub">${esc(w.subtitle)}</p>
               </div>
-              <span class="proj-badge ${p.badgeClass}">${esc(p.badge)}</span>
+              <span class="folio-status">${esc(w.status)}</span>
             </div>
-            <p class="proj-lead">${esc(p.lead)}</p>
-            <ul class="proj-points">
-              ${p.points.map(pt => `<li>${pt}</li>`).join('')}
+            <p class="folio-lead">${esc(w.lead)}</p>
+            <ul class="folio-points">
+              ${w.points.map(pt => `<li>${pt}</li>`).join('')}
             </ul>
-            <div class="tag-row">
-              ${p.tags.map(t => `<button type="button" class="skill-chip ${state.activeTag === t ? 'active' : ''}" data-tag="${esc(t)}">${esc(t)}</button>`).join('')}
+            <div class="chip-row">
+              ${w.tags.map(t => `<button type="button" class="craft-chip ${state.activeTag === t ? 'active' : ''}" data-tag="${esc(t)}">${esc(t)}</button>`).join('')}
             </div>
           </article>
         `;
       }).join('');
 
-      // Timeline
-      document.getElementById('timeline-container').innerHTML = d.timeline.map(item => `
-        <article class="tl-item ${item.accent === 'cyan' ? 'cyan' : ''}">
-          <span class="tl-node" aria-hidden="true"></span>
-          <div class="tl-top">
-            <h3 class="tl-title">${esc(item.title)}</h3>
-            <span class="tl-year">${esc(item.year)}</span>
+      // Chronicle
+      document.getElementById('chronicle-container').innerHTML = d.chronicle.map(item => `
+        <article class="chronicle-row">
+          <div class="chron-year">${esc(item.year)}</div>
+          <div>
+            <h3 class="chron-title">${esc(item.title)}</h3>
+            <div class="chron-org">${esc(item.org)}</div>
+            <p class="chron-desc">${esc(item.desc)}</p>
           </div>
-          <div class="tl-org">${esc(item.org)}</div>
-          <p class="tl-desc">${esc(item.desc)}</p>
         </article>
       `).join('');
 
-      // Capabilities
-      document.getElementById('skills-container').innerHTML = d.skills.map(s => `
-        <div class="stack-card ${s.accent === 'copper' ? 'copper' : ''}">
-          <div class="stack-card-head">
-            <span class="stack-code">${esc(s.code)}</span>
-            <h3 class="stack-title">${esc(s.title)}</h3>
+      // Disciplines
+      document.getElementById('disciplines-container').innerHTML = d.disciplines.map(s => `
+        <div class="disc-card">
+          <div class="disc-head">
+            <span class="disc-roman">${esc(s.roman)}</span>
+            <h3 class="disc-title">${esc(s.title)}</h3>
           </div>
-          <p class="stack-desc">${esc(s.desc)}</p>
-          <div class="tag-row">
-            ${s.tags.map(t => `<button type="button" class="skill-chip ${state.activeTag === t ? 'active' : ''}" data-tag="${esc(t)}">${esc(t)}</button>`).join('')}
+          <p class="disc-desc">${esc(s.desc)}</p>
+          <div class="chip-row">
+            ${s.tags.map(t => `<button type="button" class="craft-chip ${state.activeTag === t ? 'active' : ''}" data-tag="${esc(t)}">${esc(t)}</button>`).join('')}
           </div>
         </div>
       `).join('');
 
-      // Verified Honors & Certificates
-      document.getElementById('certs-container').innerHTML = d.certs.map(c => `
-        <article class="cert-card">
-          <div class="cert-top">
-            <span class="cert-year">${esc(c.year)}</span>
-            <span class="cert-badge">${esc(c.badge)}</span>
+      // Honors
+      document.getElementById('honors-container').innerHTML = d.honors.map(h => `
+        <article class="honor-card">
+          <div class="honor-top">
+            <span class="honor-year">${esc(h.year)}</span>
+            <span class="honor-rank">${esc(h.rank)}</span>
           </div>
-          <h3 class="cert-title">${esc(c.title)}</h3>
-          <span class="cert-org">${esc(c.org)}</span>
+          <h3 class="honor-title">${esc(h.title)}</h3>
+          <span class="honor-org">${esc(h.org)}</span>
         </article>
       `).join('');
 
@@ -2475,22 +2234,21 @@
         `<p class="ref-note">${esc(d.refNote)}</p>`;
     }
 
-    // Event bindings
     document.getElementById('btn-lang-en').addEventListener('click', () => {
       state.lang = 'en';
-      try { localStorage.setItem('eg_v3_lang', 'en'); } catch (_) {}
+      try { localStorage.setItem('eg_classic_lang', 'en'); } catch (_) {}
       render();
     });
 
     document.getElementById('btn-lang-tr').addEventListener('click', () => {
       state.lang = 'tr';
-      try { localStorage.setItem('eg_v3_lang', 'tr'); } catch (_) {}
+      try { localStorage.setItem('eg_classic_lang', 'tr'); } catch (_) {}
       render();
     });
 
     document.getElementById('btn-theme').addEventListener('click', () => {
       state.theme = state.theme === 'dark' ? 'light' : 'dark';
-      try { localStorage.setItem('eg_v3_theme', state.theme); } catch (_) {}
+      try { localStorage.setItem('eg_classic_theme', state.theme); } catch (_) {}
       render();
     });
 
@@ -2529,31 +2287,20 @@
     });
 
     document.querySelector('main').addEventListener('click', (e) => {
-      const chip = e.target.closest('.skill-chip');
+      const chip = e.target.closest('.craft-chip');
       if (!chip) return;
       const tag = chip.getAttribute('data-tag');
       state.activeTag = state.activeTag === tag ? null : tag;
       render();
     });
 
-    // Pointer-follow copper glow on project cards
-    document.getElementById('projects-container').addEventListener('mousemove', (e) => {
-      const card = e.target.closest('.proj-card');
-      if (!card) return;
-      const rect = card.getBoundingClientRect();
-      card.style.setProperty('--mx', (e.clientX - rect.left) + 'px');
-      card.style.setProperty('--my', (e.clientY - rect.top) + 'px');
-    });
-
-    // Scroll progress bar
     window.addEventListener('scroll', () => {
       const doc = document.documentElement;
       const max = doc.scrollHeight - doc.clientHeight;
       const pct = max > 0 ? (doc.scrollTop / max) * 100 : 0;
-      document.getElementById('scroll-progress').style.width = pct.toFixed(1) + '%';
+      document.getElementById('scroll-rule').style.width = pct.toFixed(1) + '%';
     }, { passive: true });
 
-    // Scroll reveal observer
     if ('IntersectionObserver' in window) {
       const observer = new IntersectionObserver((entries) => {
         entries.forEach(entry => {
